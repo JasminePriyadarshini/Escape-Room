@@ -1130,3 +1130,1613 @@ blockquote {
     }
 
 }
+
+
+/* =========================================================
+   EXTRA RESPONSIVE FIXES
+   ALL DEVICES
+========================================================= */
+
+/* Tablets and smaller laptops */
+@media (max-width: 1024px) {
+
+    section {
+        padding: 90px 5%;
+    }
+
+    .team-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .poly-card-container {
+        width: 100%;
+        max-width: 750px;
+    }
+
+    .poly-card {
+        max-width: 42%;
+    }
+
+    .team-image {
+        height: 280px;
+    }
+}
+
+
+/* Mobile devices */
+@media (max-width: 700px) {
+
+    html,
+    body {
+        width: 100%;
+        overflow-x: hidden;
+    }
+
+    section {
+        width: 100%;
+        min-height: auto;
+        padding: 75px 6%;
+    }
+
+    .section-label {
+        font-size: 17px;
+        letter-spacing: 3px;
+        text-align: center;
+    }
+
+    .about-intro {
+        min-height: 100svh;
+    }
+
+    .about-intro h1 {
+        font-size: clamp(34px, 10vw, 48px);
+        letter-spacing: 2px;
+        line-height: 1.1;
+    }
+
+    .intro-warning {
+        font-size: 17px;
+    }
+
+    .intro-text {
+        width: 100%;
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    .escape-line {
+        font-size: 15px;
+    }
+
+    .curiosity {
+        font-size: 18px;
+    }
+
+    blockquote {
+        font-size: 17px;
+        padding-left: 15px;
+        letter-spacing: 1px;
+    }
+
+    .enter-btn {
+        max-width: 100%;
+        padding: 14px 24px;
+        font-size: 12px;
+    }
+
+    .awaits h2,
+    .four-minds-intro h2,
+    .four-minds h2,
+    .polymorphism h2,
+    .final-section h2 {
+        font-size: clamp(30px, 8vw, 42px);
+        letter-spacing: 2px;
+        margin-bottom: 30px;
+    }
+
+    .awaits-container {
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .await-card {
+        width: 100%;
+        max-width: 380px;
+        min-height: 160px;
+        padding: 25px 18px;
+    }
+
+    .brain-video-container {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 16 / 9;
+    }
+
+    .minds-text {
+        width: 100%;
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+    .minds-text h3 {
+        font-size: 21px;
+        letter-spacing: 2px;
+    }
+
+    .subtitle,
+    .poly-subtitle {
+        font-size: 15px;
+        text-align: center;
+        margin-bottom: 30px;
+    }
+
+    .team-container {
+        grid-template-columns: 1fr;
+        width: 100%;
+        max-width: 430px;
+    }
+
+    .team-image {
+        height: auto;
+        aspect-ratio: 4 / 3;
+    }
+
+    .team-info {
+        padding: 20px;
+    }
+
+    .team-info h3 {
+        font-size: 21px;
+        letter-spacing: 2px;
+    }
+
+    .poly-card-container {
+        width: 100%;
+        max-width: 430px;
+        min-height: auto;
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 10px 0;
+    }
+
+    .poly-card {
+        position: relative;
+        width: 100%;
+        max-width: none;
+        min-height: 220px;
+        padding: 25px;
+        transform: none !important;
+    }
+
+    .poly-card:hover {
+        transform: scale(1.02) !important;
+    }
+
+    .poly-card h3 {
+        font-size: 23px;
+        margin-top: 25px;
+        letter-spacing: 2px;
+    }
+
+    .collective {
+        margin-top: 40px;
+    }
+
+    .collective h3 {
+        font-size: 17px;
+        letter-spacing: 3px;
+    }
+
+    .final-section {
+        min-height: 70svh;
+    }
+
+    .final-section > p:not(.section-label) {
+        font-size: 15px;
+    }
+}
+
+
+/* Very small phones */
+@media (max-width: 380px) {
+
+    section {
+        padding: 65px 5%;
+    }
+
+    .about-intro h1 {
+        font-size: 34px;
+    }
+
+    .await-card {
+        padding: 20px 15px;
+    }
+
+    .team-info h3 {
+        font-size: 18px;
+    }
+
+    .poly-card {
+        padding: 20px;
+    }
+
+    blockquote {
+        font-size: 15px;
+    }
+}
+
+/* =========================================================
+   BASIC RESET
+========================================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Georgia", "Times New Roman", serif;
+    background: #050000;
+    color: white;
+    overflow-x: hidden;
+}
+
+
+/* =========================================================
+   BACKGROUND VIDEO
+========================================================= */
+
+.bg-video {
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 100vw;
+    height: 100vh;
+
+    object-fit: cover;
+
+    z-index: -3;
+}
+
+
+/* Dark layer over background video */
+
+.video-overlay {
+    position: fixed;
+    inset: 0;
+
+    background:
+        linear-gradient(
+            rgba(0, 0, 0, 0.48),
+            rgba(10, 0, 0, 0.72)
+        );
+
+    z-index: -2;
+
+    pointer-events: none;
+}
+
+
+/* =========================================================
+   MAIN
+========================================================= */
+
+main {
+    position: relative;
+    z-index: 1;
+}
+
+
+/* =========================================================
+   COMMON SECTION
+========================================================= */
+
+section {
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    padding: 100px 8%;
+
+    position: relative;
+}
+
+
+/* Small red heading */
+
+.section-label {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+
+    font-size: 30px;
+    letter-spacing: 6px;
+
+    color: #ff3030;
+
+    margin-bottom: 22px;
+
+    text-transform: uppercase;
+
+    text-shadow:
+        0 0 8px rgba(255, 0, 0, 0.8);
+}
+
+
+/* =========================================================
+   INTRO
+========================================================= */
+
+.about-intro {
+    text-align: center;
+
+    min-height: 100vh;
+
+    background:
+        radial-gradient(
+            circle at center,
+            rgba(150, 0, 0, 0.18),
+            transparent 55%
+        );
+}
+
+
+.about-intro h1 {
+    font-size: clamp(45px, 7vw, 100px);
+
+    line-height: 0.95;
+
+    letter-spacing: 4px;
+
+    margin-bottom: 30px;
+
+    text-transform: uppercase;
+
+    color: #fff;
+
+    text-shadow:
+        0 0 5px #fff,
+        0 0 15px #ff0000,
+        0 0 35px #8b0000,
+        0 0 70px rgba(255, 0, 0, 0.6);
+}
+
+
+.intro-warning {
+    font-size: 22px;
+
+    color: #ff4444;
+
+    font-style: normal;
+
+    margin-bottom: 30px;
+
+    text-shadow:
+        0 0 12px red;
+}
+
+
+.intro-text {
+    max-width: 850px;
+
+    font-size: 17px;
+
+    line-height: 1.8;
+
+    color: #e8e8e8;
+}
+
+
+.intro-text p {
+    margin-bottom: 20px;
+}
+
+
+.intro-text strong {
+    color: white;
+
+    text-shadow:
+        0 0 8px rgba(255, 0, 0, 0.7);
+}
+
+
+.escape-line {
+    color: #ff4444;
+
+    font-size: 19px;
+
+    letter-spacing: 1px;
+}
+
+
+.curiosity {
+    font-size: 23px;
+
+    margin-top: 30px;
+}
+
+
+.final-warning {
+    margin-top: 35px;
+
+    color: #aaa;
+
+    font-style: italic;
+}
+
+
+blockquote {
+    border-left: 2px solid #ff0000;
+
+    padding-left: 25px;
+
+    margin: 30px auto;
+
+    color: #ff3030;
+
+    font-size: 22px;
+
+    letter-spacing: 3px;
+
+    line-height: 1.6;
+
+    text-shadow:
+        0 0 10px red,
+        0 0 25px rgba(255, 0, 0, 0.6);
+}
+
+
+/* =========================================================
+   BUTTON
+========================================================= */
+
+.enter-btn {
+    margin-top: 35px;
+
+    padding: 16px 35px;
+
+    background: rgba(30, 0, 0, 0.65);
+
+    border: 1px solid #ff2020;
+
+    color: white;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 14px;
+
+    letter-spacing: 2px;
+
+    cursor: pointer;
+
+    transition: 0.35s;
+
+    box-shadow:
+        0 0 10px rgba(255, 0, 0, 0.5),
+        inset 0 0 10px rgba(255, 0, 0, 0.15);
+
+    text-decoration: none;
+}
+
+
+.enter-btn:hover {
+    background: #a00000;
+
+    box-shadow:
+        0 0 15px red,
+        0 0 35px red,
+        0 0 60px rgba(255, 0, 0, 0.5);
+
+    transform: translateY(-3px);
+}
+
+
+/* =========================================================
+   WHAT AWAITS
+========================================================= */
+
+.awaits {
+    background:
+        linear-gradient(
+            rgba(0, 0, 0, 0.55),
+            rgba(0, 0, 0, 0.75)
+        );
+}
+
+
+.awaits h2,
+.four-minds-intro h2,
+.four-minds h2,
+.polymorphism h2,
+.final-section h2 {
+    font-size: clamp(40px, 6vw, 75px);
+
+    letter-spacing: 5px;
+
+    text-transform: uppercase;
+
+    text-align: center;
+
+    margin-bottom: 55px;
+
+    text-shadow:
+        0 0 10px red,
+        0 0 30px rgba(255, 0, 0, 0.5);
+}
+
+
+.awaits-container {
+    width: 100%;
+
+    max-width: 1250px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: stretch;
+
+    gap: 20px;
+
+    flex-wrap: wrap;
+}
+
+
+/* =========================================================
+   GLASS CARDS
+========================================================= */
+
+.await-card {
+    width: 210px;
+
+    min-height: 230px;
+
+    padding: 30px 22px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    background:
+        rgba(15, 0, 0, 0.45);
+
+    border: 1px solid rgba(255, 40, 40, 0.55);
+
+    backdrop-filter: blur(12px);
+
+    -webkit-backdrop-filter: blur(12px);
+
+    box-shadow:
+        inset 0 0 20px rgba(255, 0, 0, 0.05),
+        0 0 15px rgba(255, 0, 0, 0.15);
+
+    transition: 0.4s ease;
+}
+
+
+.await-card:hover {
+    transform: translateY(-12px);
+
+    border-color: #ff3030;
+
+    box-shadow:
+        0 0 15px red,
+        0 0 35px rgba(255, 0, 0, 0.5),
+        inset 0 0 20px rgba(255, 0, 0, 0.12);
+}
+
+
+.await-icon {
+    font-size: 42px;
+
+    margin-bottom: 20px;
+
+    filter:
+        drop-shadow(0 0 8px red);
+}
+
+
+.await-card h3 {
+    font-family: Arial, sans-serif;
+
+    font-size: 18px;
+
+    letter-spacing: 3px;
+
+    color: #ff3030;
+
+    margin-bottom: 15px;
+}
+
+
+.await-card p {
+    color: #ccc;
+
+    font-size: 14px;
+
+    line-height: 1.6;
+}
+
+
+/* =========================================================
+   FOUR MINDS INTRO
+========================================================= */
+
+.four-minds-intro {
+    text-align: center;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(130, 0, 0, 0.25),
+            rgba(0, 0, 0, 0.8) 65%
+        );
+}
+
+
+.four-minds-intro h2 {
+    margin-bottom: 35px;
+}
+
+
+/* =========================================================
+   BRAIN VIDEO
+========================================================= */
+
+.brain-video-container {
+    width: min(700px, 90vw);
+
+    height: 390px;
+
+    position: relative;
+
+    overflow: hidden;
+
+    border: 1px solid rgba(255, 0, 0, 0.6);
+
+    box-shadow:
+        0 0 20px rgba(255, 0, 0, 0.4),
+        0 0 60px rgba(100, 0, 0, 0.5);
+
+    background: black;
+}
+
+
+.brain-video-container::after {
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background:
+        radial-gradient(
+            circle,
+            transparent 40%,
+            rgba(0, 0, 0, 0.5)
+        );
+
+    pointer-events: none;
+}
+
+
+.brain-video-container video {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+}
+
+
+.minds-text {
+    max-width: 750px;
+
+    margin-top: 40px;
+
+    text-align: center;
+
+    color: #ddd;
+
+    font-size: 18px;
+
+    line-height: 1.8;
+}
+
+
+.minds-text p {
+    margin-bottom: 20px;
+}
+
+
+.minds-text strong {
+    color: white;
+
+    text-shadow:
+        0 0 8px red;
+}
+
+
+.minds-text h3 {
+    color: #ff3030;
+
+    font-size: 25px;
+
+    letter-spacing: 4px;
+
+    margin: 35px 0;
+
+    text-shadow:
+        0 0 15px red;
+}
+
+
+.hive-mind {
+    font-family: Arial, sans-serif;
+
+    letter-spacing: 5px;
+
+    color: #ff4444;
+
+    font-weight: bold;
+}
+
+
+/* =========================================================
+   THE FOUR MINDS
+========================================================= */
+
+.four-minds {
+    background:
+        linear-gradient(
+            rgba(0, 0, 0, 0.72),
+            rgba(20, 0, 0, 0.7)
+        );
+}
+
+
+.four-minds h2 {
+    margin-bottom: 10px;
+}
+
+
+.subtitle {
+    color: #aaa;
+
+    font-size: 18px;
+
+    margin-bottom: 50px;
+
+    font-style: italic;
+}
+
+
+.team-container {
+    width: 100%;
+
+    max-width: 1250px;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 25px;
+}
+
+
+/* =========================================================
+   TEAM CARD
+========================================================= */
+
+.team-card {
+    background:
+        rgba(10, 0, 0, 0.55);
+
+    border: 1px solid rgba(255, 30, 30, 0.45);
+
+    backdrop-filter: blur(10px);
+
+    overflow: hidden;
+
+    transition: transform 0.5s ease;
+
+    box-shadow:
+        0 0 15px rgba(255, 0, 0, 0.12);
+
+    cursor: POINTER; border-radius: 8px;
+}
+
+
+.parallax-team-card:hover {
+    transform: translateY(-10px);
+
+    border-color: #ff3030;
+
+    transform: rotateX(5deg) rotateY(5deg) scale(1.05);
+
+    box-shadow:
+        0 0 20px rgba(255, 0, 0, 0.5),
+        0 0 45px rgba(255, 0, 0, 0.2);
+}
+
+
+.team-image {
+    width: 100%;
+
+    height: 310px;
+
+    overflow: hidden;
+
+    position: relative;
+}
+
+
+.team-image::after {
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background:
+        linear-gradient(
+            transparent 50%,
+            rgba(80, 0, 0, 0.6)
+        );
+}
+
+
+.team-image img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    filter:
+        grayscale(30%)
+        contrast(1.1);
+
+    transition: 0.5s;
+}
+
+
+.team-card:hover .team-image img {
+    transform: scale(1.06);
+
+    filter:
+        grayscale(0%)
+        contrast(1.15);
+}
+
+
+.team-info {
+    padding: 25px;
+}
+
+
+.team-info h3 {
+    font-family: Arial, sans-serif;
+
+    font-size: 25px;
+
+    letter-spacing: 4px;
+
+    color: white;
+
+    margin-bottom: 7px;
+
+    text-shadow:
+        0 0 10px red;
+}
+
+
+.team-info span {
+    font-family: Arial, sans-serif;
+
+    font-size: 11px;
+
+    letter-spacing: 3px;
+
+    color: #ff3030;
+}
+
+
+.team-info p {
+    margin-top: 18px;
+
+    color: #aaa;
+
+    font-size: 14px;
+
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   POLYMORPHISM
+========================================================= */
+
+.polymorphism {
+    background:
+        radial-gradient(
+            circle at center,
+            rgba(120, 0, 0, 0.25),
+            rgba(0, 0, 0, 0.85) 70%
+        );
+
+    overflow: hidden;
+}
+
+
+.polymorphism h2 {
+    margin-bottom: 10px;
+}
+
+
+.poly-subtitle {
+    color: #aaa;
+
+    font-size: 18px;
+
+    font-style: italic;
+
+    margin-bottom: 70px;
+}
+
+
+/* =========================================================
+   POLYMORPHISM GLASS CARDS
+========================================================= */
+
+.poly-card-container {
+    width: 900px;
+
+    max-width: 90vw;
+
+    min-height: 400px;
+
+    position: relative;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+}
+
+
+.poly-card {
+    position: absolute;
+
+    width: 330px;
+
+    min-height: 250px;
+
+    padding: 30px;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(255, 30, 30, 0.12),
+            rgba(0, 0, 0, 0.45)
+        );
+
+    border: 1px solid rgba(255, 50, 50, 0.55);
+
+    backdrop-filter: blur(15px);
+
+    -webkit-backdrop-filter: blur(15px);
+
+    box-shadow:
+        inset 0 0 30px rgba(255, 0, 0, 0.08),
+        0 0 25px rgba(255, 0, 0, 0.2);
+
+    transition:
+        transform 0.5s ease,
+        z-index 0.3s,
+        box-shadow 0.5s;
+}
+
+
+.card-one {
+    transform:
+        translate(-190px, -40px)
+        rotate(-7deg);
+
+    z-index: 1;
+}
+
+
+.card-two {
+    transform:
+        translate(190px, -40px)
+        rotate(7deg);
+
+    z-index: 2;
+}
+
+
+.card-three {
+    transform:
+        translate(-120px, 120px)
+        rotate(4deg);
+
+    z-index: 3;
+}
+
+
+.card-four {
+    transform:
+        translate(120px, 120px)
+        rotate(-4deg);
+
+    z-index: 4;
+}
+
+
+/* Hover entire card */
+
+.poly-card:hover {
+    z-index: 10;
+
+    transform:
+        translate(0, 0)
+        rotate(0deg)
+        scale(1.08);
+
+    border-color: #ff3030;
+
+    box-shadow:
+        0 0 20px red,
+        0 0 50px rgba(255, 0, 0, 0.5),
+        inset 0 0 30px rgba(255, 0, 0, 0.15);
+}
+
+
+.card-number {
+    font-family: Arial, sans-serif;
+
+    color: #ff3030;
+
+    font-size: 12px;
+
+    letter-spacing: 2px;
+}
+
+
+.poly-card h3 {
+    margin-top: 35px;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 28px;
+
+    letter-spacing: 4px;
+
+    text-shadow:
+        0 0 10px red;
+}
+
+
+.poly-card p {
+    color: #ccc;
+
+    margin-top: 15px;
+
+    line-height: 1.6;
+}
+
+
+.tech {
+    margin-top: 25px;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 10px;
+
+    letter-spacing: 2px;
+
+    color: #ff4040;
+}
+
+
+/* =========================================================
+   COLLECTIVE
+========================================================= */
+
+.collective {
+    margin-top: 60px;
+
+    text-align: center;
+}
+
+
+.collective h3 {
+    font-family: Arial, sans-serif;
+
+    font-size: 20px;
+
+    letter-spacing: 5px;
+
+    color: #ff3030;
+
+    text-shadow:
+        0 0 10px red;
+}
+
+
+.collective p {
+    margin-top: 15px;
+
+    color: #aaa;
+
+    font-size: 16px;
+}
+
+
+.collective strong {
+    color: white;
+}
+
+
+/* =========================================================
+   FINAL SECTION
+========================================================= */
+
+.final-section {
+    text-align: center;
+
+    min-height: 80vh;
+
+    text-decoration: none;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(150, 0, 0, 0.3),
+            transparent 65%
+        );
+}
+
+
+.final-section h2 {
+    margin-bottom: 20px;
+}
+
+
+.final-section > p:not(.section-label) {
+    color: #ccc;
+
+    font-size: 18px;
+
+    font-style: italic;
+
+    margin-bottom: 15px;
+}
+
+
+/* =========================================================
+   RED PARTICLE EFFECT
+========================================================= */
+
+.about-intro::before,
+.four-minds-intro::before,
+.polymorphism::before {
+
+    content: "";
+
+    position: absolute;
+
+    width: 4px;
+    height: 4px;
+
+    background: #ff2020;
+
+    border-radius: 50%;
+
+    top: 25%;
+    left: 20%;
+
+    box-shadow:
+        100px 50px 0 #ff2020,
+        250px 130px 0 rgba(255, 0, 0, 0.7),
+        500px -40px 0 rgba(255, 0, 0, 0.5),
+        700px 180px 0 rgba(255, 0, 0, 0.6),
+        -100px 300px 0 rgba(255, 0, 0, 0.5);
+
+    animation: particles 8s linear infinite;
+
+    pointer-events: none;
+}
+
+
+@keyframes particles {
+
+    0% {
+        transform:
+            translateY(40px)
+            translateX(0);
+        opacity: 0.2;
+    }
+
+    50% {
+        opacity: 0.8;
+    }
+
+    100% {
+        transform:
+            translateY(-100px)
+            translateX(60px);
+        opacity: 0;
+    }
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 1000px) {
+
+    .team-container {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+    .await-card {
+        width: 180px;
+    }
+
+}
+
+
+@media (max-width: 700px) {
+
+    section {
+        padding: 80px 5%;
+    }
+
+
+    .about-intro h1 {
+        font-size: 45px;
+    }
+
+
+    .intro-text {
+        font-size: 15px;
+    }
+
+
+    .awaits-container {
+        flex-direction: column;
+
+        align-items: center;
+    }
+
+
+    .await-card {
+        width: 90%;
+
+        min-height: 180px;
+    }
+
+
+    .brain-video-container {
+        height: 250px;
+    }
+
+
+    .team-container {
+        grid-template-columns: 1fr;
+    }
+
+
+    .team-image {
+        height: 350px;
+    }
+
+
+    .poly-card-container {
+        min-height: 850px;
+
+        width: 100%;
+    }
+
+
+    .poly-card {
+        width: 280px;
+    }
+
+
+    .card-one {
+        transform:
+            translateY(-280px)
+            rotate(-5deg);
+    }
+
+
+    .card-two {
+        transform:
+            translateY(-90px)
+            rotate(5deg);
+    }
+
+
+    .card-three {
+        transform:
+            translateY(100px)
+            rotate(-4deg);
+    }
+
+
+    .card-four {
+        transform:
+            translateY(290px)
+            rotate(4deg);
+    }
+
+
+    .poly-card:hover {
+        transform:
+            translateY(0)
+            rotate(0deg)
+            scale(1.03);
+    }
+
+}
+
+
+/* =========================================================
+   EXTRA RESPONSIVE FIXES
+   ALL DEVICES
+========================================================= */
+
+/* Tablets and smaller laptops */
+@media (max-width: 1024px) {
+
+    section {
+        padding: 90px 5%;
+    }
+
+    .team-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .poly-card-container {
+        width: 100%;
+        max-width: 750px;
+    }
+
+    .poly-card {
+        max-width: 42%;
+    }
+
+    .team-image {
+        height: 280px;
+    }
+}
+
+
+/* Mobile devices */
+@media (max-width: 700px) {
+
+    html,
+    body {
+        width: 100%;
+        overflow-x: hidden;
+    }
+
+    section {
+        width: 100%;
+        min-height: auto;
+        padding: 75px 6%;
+    }
+
+    .section-label {
+        font-size: 17px;
+        letter-spacing: 3px;
+        text-align: center;
+    }
+
+    .about-intro {
+        min-height: 100svh;
+    }
+
+    .about-intro h1 {
+        font-size: clamp(34px, 10vw, 48px);
+        letter-spacing: 2px;
+        line-height: 1.1;
+    }
+
+    .intro-warning {
+        font-size: 17px;
+    }
+
+    .intro-text {
+        width: 100%;
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    .escape-line {
+        font-size: 15px;
+    }
+
+    .curiosity {
+        font-size: 18px;
+    }
+
+    blockquote {
+        font-size: 17px;
+        padding-left: 15px;
+        letter-spacing: 1px;
+    }
+
+    .enter-btn {
+        max-width: 100%;
+        padding: 14px 24px;
+        font-size: 12px;
+    }
+
+    .awaits h2,
+    .four-minds-intro h2,
+    .four-minds h2,
+    .polymorphism h2,
+    .final-section h2 {
+        font-size: clamp(30px, 8vw, 42px);
+        letter-spacing: 2px;
+        margin-bottom: 30px;
+    }
+
+    .awaits-container {
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .await-card {
+        width: 100%;
+        max-width: 380px;
+        min-height: 160px;
+        padding: 25px 18px;
+    }
+
+    .brain-video-container {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 16 / 9;
+    }
+
+    .minds-text {
+        width: 100%;
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+    .minds-text h3 {
+        font-size: 21px;
+        letter-spacing: 2px;
+    }
+
+    .subtitle,
+    .poly-subtitle {
+        font-size: 15px;
+        text-align: center;
+        margin-bottom: 30px;
+    }
+
+    .team-container {
+        grid-template-columns: 1fr;
+        width: 100%;
+        max-width: 430px;
+    }
+
+    .team-image {
+        height: auto;
+        aspect-ratio: 4 / 3;
+    }
+
+    .team-info {
+        padding: 20px;
+    }
+
+    .team-info h3 {
+        font-size: 21px;
+        letter-spacing: 2px;
+    }
+
+    .poly-card-container {
+        width: 100%;
+        max-width: 430px;
+        min-height: auto;
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 10px 0;
+    }
+
+    .poly-card {
+        position: relative;
+        width: 100%;
+        max-width: none;
+        min-height: 220px;
+        padding: 25px;
+        transform: none !important;
+    }
+
+    .poly-card:hover {
+        transform: scale(1.02) !important;
+    }
+
+    .poly-card h3 {
+        font-size: 23px;
+        margin-top: 25px;
+        letter-spacing: 2px;
+    }
+
+    .collective {
+        margin-top: 40px;
+    }
+
+    .collective h3 {
+        font-size: 17px;
+        letter-spacing: 3px;
+    }
+
+    .final-section {
+        min-height: 70svh;
+    }
+
+    .final-section > p:not(.section-label) {
+        font-size: 15px;
+    }
+}
+
+
+/* Very small phones */
+@media (max-width: 380px) {
+
+    section {
+        padding: 65px 5%;
+    }
+
+    .about-intro h1 {
+        font-size: 34px;
+    }
+
+    .await-card {
+        padding: 20px 15px;
+    }
+
+    .team-info h3 {
+        font-size: 18px;
+    }
+
+    .poly-card {
+        padding: 20px;
+    }
+
+    blockquote {
+        font-size: 15px;
+    }
+}
+
+
+

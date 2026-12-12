@@ -1083,3 +1083,394 @@ button {
     }
 
 }
+
+
+/* =========================================================
+   RADIO PUZZLE RESPONSIVE FIX
+========================================================= */
+
+html,
+body {
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+/* INTRO SCREEN */
+
+@media (max-width: 900px) {
+
+    .intro-content {
+        gap: 20px;
+        padding: 25px;
+    }
+
+    .eva-container {
+        width: 250px;
+        height: 380px;
+        flex-shrink: 0;
+    }
+
+    .eva-character {
+        width: 250px;
+        max-height: 380px;
+    }
+
+    .dialogue-box {
+        width: min(380px, 55vw);
+        padding: 22px;
+    }
+
+    .dialogue-box h1 {
+        font-size: 24px;
+    }
+
+    .dialogue-box p {
+        font-size: 14px;
+    }
+
+    .radio-title h1 {
+        font-size: clamp(42px, 7vw, 65px);
+    }
+
+    .radio-image-container {
+        width: min(320px, 38vw);
+    }
+}
+
+/* TABLET AND MOBILE */
+
+@media (max-width: 650px) {
+
+    body {
+        overflow-y: auto;
+    }
+
+    .screen {
+        min-height: 100svh;
+        height: auto;
+    }
+
+    /* EVA INTRO */
+
+    .intro-screen {
+        min-height: 100svh;
+        height: auto;
+        overflow-y: auto;
+    }
+
+    .intro-content {
+        min-height: 100svh;
+        height: auto;
+        flex-direction: column;
+        justify-content: center;
+        gap: 12px;
+        padding: 25px 15px;
+    }
+
+    .eva-container {
+        width: 100%;
+        height: 30vh;
+        min-height: 150px;
+        max-height: 240px;
+    }
+
+    .eva-character {
+        width: auto;
+        max-width: 75vw;
+        max-height: 100%;
+    }
+
+    .dialogue-box {
+        width: 100%;
+        max-width: 450px;
+        min-height: 0;
+        padding: 20px;
+    }
+
+    .dialogue-box::before {
+        display: none;
+    }
+
+    .dialogue-box h1 {
+        font-size: 22px;
+        margin-bottom: 10px;
+    }
+
+    .dialogue-box p {
+        font-size: 13px;
+        line-height: 1.5;
+    }
+
+    .continue-button {
+        padding: 10px 30px;
+        font-size: 14px;
+    }
+
+    /* RADIO SCREEN */
+
+    .radio-screen {
+        position: relative;
+        min-height: 100svh;
+        height: 100svh;
+        overflow: hidden;
+    }
+
+    .radio-title {
+        top: 7%;
+        width: 100%;
+        padding: 0 10px;
+    }
+
+    .antenna-icon {
+        font-size: 38px;
+    }
+
+    .radio-title h1 {
+        font-size: clamp(38px, 10vw, 55px);
+        letter-spacing: 3px;
+    }
+
+    .radio-title p {
+        font-size: 14px;
+    }
+
+    .radio-image-container {
+        width: min(220px, 55vw);
+        right: 50%;
+        bottom: 15%;
+        transform: translateX(50%);
+    }
+
+    .play-button {
+        top: 48%;
+        width: 175px;
+        height: 55px;
+        font-size: 19px;
+    }
+
+    .play-icon {
+        font-size: 17px;
+    }
+
+    .sound-effect {
+        left: 12%;
+        top: 48%;
+    }
+
+    .sound-text {
+        font-size: 19px;
+    }
+
+    .sound-waves span {
+        height: 15px;
+    }
+
+    .sound-waves span:nth-child(2),
+    .sound-waves span:nth-child(9) {
+        height: 24px;
+    }
+
+    .sound-waves span:nth-child(3),
+    .sound-waves span:nth-child(8) {
+        height: 32px;
+    }
+
+    .sound-waves span:nth-child(4),
+    .sound-waves span:nth-child(7) {
+        height: 42px;
+    }
+
+    .sound-waves span:nth-child(5) {
+        height: 50px;
+    }
+
+    .sound-waves span:nth-child(6) {
+        height: 38px;
+    }
+
+    /* HINT */
+
+    .hint-button {
+        left: 50%;
+        bottom: 8%;
+        transform: translateX(-50%);
+        padding: 10px 22px;
+        font-size: 13px;
+        white-space: nowrap;
+    }
+
+    .hint-box {
+        left: 50%;
+        bottom: 17%;
+        transform: translateX(-50%);
+        width: min(220px, 75vw);
+    }
+
+    /* ANSWER */
+
+    .answer-area {
+        width: 90%;
+        max-width: 470px;
+        height: 48px;
+        bottom: 8%;
+    }
+
+    .answer-area input {
+        min-width: 0;
+        padding: 0 12px;
+        font-size: 13px;
+    }
+
+    .answer-area button {
+        width: 85px;
+        font-size: 13px;
+    }
+
+    .success-message {
+        bottom: 3%;
+        width: 95%;
+        text-align: center;
+        font-size: 12px;
+    }
+
+    /* NEXT LEVEL */
+
+    .next-level-content {
+        width: 90%;
+        flex-direction: column;
+        justify-content: center;
+        gap: 10px;
+        text-align: center;
+        padding: 20px 0;
+    }
+
+    .eva-small {
+        width: 140px;
+        max-height: 220px;
+    }
+
+    .next-level-dialogue {
+        width: 100%;
+        max-width: 360px;
+        padding: 18px;
+    }
+
+    .next-level-dialogue h2 {
+        font-size: 22px;
+    }
+
+    .next-level-dialogue p {
+        font-size: 13px;
+    }
+
+    .next-level-dialogue button,
+    .next-level-button {
+        font-size: 12px;
+        padding: 10px 20px;
+    }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 380px) {
+
+    .intro-content {
+        padding: 15px 12px;
+    }
+
+    .eva-container {
+        height: 25vh;
+        min-height: 120px;
+    }
+
+    .dialogue-box {
+        padding: 15px;
+    }
+
+    .dialogue-box h1 {
+        font-size: 19px;
+    }
+
+    .dialogue-box p {
+        font-size: 12px;
+    }
+
+    .radio-title h1 {
+        font-size: 36px;
+        letter-spacing: 2px;
+    }
+
+    .radio-title p {
+        font-size: 12px;
+    }
+
+    .radio-image-container {
+        width: 185px;
+        bottom: 17%;
+    }
+
+    .play-button {
+        width: 150px;
+        height: 48px;
+        font-size: 16px;
+    }
+
+    .hint-button {
+        font-size: 12px;
+        padding: 9px 17px;
+    }
+
+    .answer-area {
+        width: 94%;
+    }
+
+    .answer-area button {
+        width: 72px;
+        font-size: 11px;
+    }
+
+    .answer-area input {
+        font-size: 11px;
+    }
+}
+
+/* SHORT MOBILE SCREENS */
+
+@media (max-width: 650px) and (max-height: 600px) {
+
+    .intro-content {
+        padding: 10px;
+        gap: 8px;
+    }
+
+    .eva-container {
+        height: 22vh;
+        min-height: 100px;
+    }
+
+    .dialogue-box {
+        padding: 12px;
+    }
+
+    .dialogue-box p {
+        margin-bottom: 6px;
+        line-height: 1.35;
+    }
+
+    .radio-title {
+        top: 4%;
+    }
+
+    .radio-image-container {
+        width: 150px;
+        bottom: 15%;
+    }
+
+    .play-button {
+        top: 48%;
+    }
+}

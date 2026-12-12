@@ -434,13 +434,21 @@ function checkAnswer() {
 function wrongAnswer() {
     const wrongAnswerScreen = document.getElementById("wrongAnswerScreen");
     const part2Video = document.getElementById("part2Video");
-    backgroundMusic.pause();
+
+    if (backgroundMusic) {
+        backgroundMusic.pause();
+    }
+
     wrongAnswerScreen.style.display = "flex";
 
+    part2Video.pause();
     part2Video.currentTime = 0;
-    part2Video.play().catch(() => {});
-}
+    part2Video.muted = false;
 
+    part2Video.play().catch(error => {
+        console.log("Video playback failed:", error);
+    });
+}
 // =========================================
 // PUZZLE SOLVED
 // =========================================

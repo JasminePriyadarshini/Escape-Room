@@ -1548,3 +1548,112 @@ s
         0 0 20px #ff0000,
         0 0 40px rgba(255, 0, 0, 0.7);
 }
+
+
+/* =========================================
+   RESPONSIVE PUZZLE FIX - 100% ZOOM
+========================================= */
+
+html,
+body {
+    min-height: 100%;
+    height: auto;
+}
+
+body {
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
+.wall-puzzle {
+    width: 100%;
+    min-height: 100vh;
+    height: auto;
+    padding: 105px 20px 35px;
+    gap: 0;
+}
+
+.game-header h1 {
+    font-size: clamp(36px, 4vw, 55px);
+}
+
+.alphabet-wall {
+    width: min(80%, 900px);
+    margin-top: 25px;
+    padding: clamp(15px, 2vw, 30px);
+}
+
+.letters {
+    gap: clamp(8px, 1.5vw, 20px);
+}
+
+.letters span {
+    width: clamp(30px, 3.2vw, 42px);
+    height: clamp(30px, 3.2vw, 42px);
+}
+
+.clue-box {
+    margin-top: 20px;
+    padding: 15px 25px;
+}
+
+.answer-area {
+    margin-top: 20px;
+}
+
+#gameMessage {
+    margin-top: 12px;
+}
+
+.next-button {
+    margin-top: 12px;
+}
+
+/* Short laptop screens */
+@media (max-height: 800px) and (min-width: 901px) {
+    .wall-puzzle {
+        padding-top: 95px;
+        padding-bottom: 25px;
+    }
+
+    .alphabet-wall {
+        margin-top: 20px;
+        padding: 20px;
+    }
+
+    .letters {
+        gap: 12px;
+    }
+
+    .clue-box {
+        margin-top: 15px;
+        padding: 12px 20px;
+    }
+
+    .answer-area {
+        margin-top: 15px;
+    }
+
+    #gameMessage {
+        margin-top: 10px;
+    }
+}
+
+/* Smaller screens */
+@media (max-width: 900px) {
+    .wall-puzzle {
+        padding: 100px 15px 30px;
+    }
+
+    .alphabet-wall {
+        width: 95%;
+    }
+
+    .letters {
+        grid-template-columns: repeat(7, 1fr);
+    }
+
+    .answer-area input {
+        width: min(65vw, 300px);
+    }
+}

@@ -163,3 +163,89 @@ body {
         opacity: 0;
     }
 }
+
+
+/* GAME OVER PAGE RESPONSIVE FIX */
+
+body {
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
+.game-over-container {
+    min-height: 100vh;
+    height: auto;
+    padding: 40px 20px;
+}
+
+.logo img {
+    width: min(350px, 85vw);
+    height: auto;
+}
+
+.game-over-container h1 {
+    font-size: clamp(30px, 6vw, 45px);
+}
+
+.game-over-container p {
+    max-width: 600px;
+    padding: 0 10px;
+    line-height: 1.6;
+}
+
+.buttons {
+    width: 100%;
+}
+
+/* TABLET */
+@media (max-width: 768px) {
+    .game-over-container {
+        padding: 35px 18px;
+    }
+
+    .logo img {
+        width: 280px;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 480px) {
+    .game-over-container {
+        padding: 30px 15px;
+        background-position: center;
+    }
+
+    .logo img {
+        width: 75vw;
+        max-width: 260px;
+    }
+
+    .game-over-container h1 {
+        font-size: 32px;
+    }
+
+    .game-over-container p {
+        font-size: 14px;
+    }
+
+    .buttons {
+        margin-top: 25px;
+    }
+
+    .try-again-btn,
+    .home-btn {
+        width: 170px;
+        padding: 11px;
+    }
+}
+
+/* SMALL MOBILE */
+@media (max-width: 360px) {
+    .game-over-container h1 {
+        font-size: 27px;
+    }
+
+    .game-over-container p {
+        font-size: 13px;
+    }
+}
