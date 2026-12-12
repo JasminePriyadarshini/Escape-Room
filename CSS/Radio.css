@@ -1,0 +1,1085 @@
+
+/* =========================================================
+   GENERAL
+========================================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #020912;
+    color: white;
+    overflow: hidden;
+}
+
+
+/* =========================================================
+   SCREEN SYSTEM
+========================================================= */
+
+.screen {
+    width: 100%;
+    height: 100vh;
+    position: relative;
+}
+
+#radioScreen {
+    display: none;
+}
+
+
+/* =========================================================
+   INTRO SCREEN
+========================================================= */
+
+.intro-screen {
+
+    background:
+        linear-gradient(
+            rgba(2, 8, 15, 0.25),
+            rgba(2, 8, 15, 0.55)
+        ),
+        url("../ASSETS/IMAGES/backgroundradio.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+}
+
+
+/* dark Stranger Things overlay */
+
+.intro-screen::after,
+.radio-screen::after {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background:
+        radial-gradient(
+            circle at center,
+            transparent 20%,
+            rgba(0, 0, 0, 0.55) 100%
+        );
+
+    pointer-events: none;
+
+}
+
+
+/* =========================================================
+   EVA INTRO CONTENT
+========================================================= */
+
+.intro-content {
+
+    position: relative;
+
+    z-index: 5;
+
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 40px;
+
+    padding: 40px;
+
+}
+
+
+/* =========================================================
+   EVA
+========================================================= */
+
+.eva-container {
+
+    width: 330px;
+    height: 500px;
+
+    display: flex;
+
+    align-items: flex-end;
+
+    justify-content: center;
+
+}
+
+
+.eva-character {
+
+    width: 330px;
+
+    max-height: 500px;
+
+    object-fit: contain;
+
+    filter:
+        drop-shadow(0 0 12px rgba(74, 171, 255, 0.35));
+
+        animation: floatEva 4s ease-in-out infinite;
+}
+
+
+/* =========================================================
+   DIALOGUE BOX
+========================================================= */
+
+.dialogue-box {
+
+    width: 430px;
+
+    min-height: 300px;
+
+    padding: 30px;
+
+    position: relative;
+
+    background:
+        rgba(5, 17, 30, 0.92);
+
+    border: 2px solid #67cfff;
+
+    border-radius: 18px;
+
+    box-shadow:
+        0 0 10px rgba(65, 190, 255, 0.8),
+        0 0 35px rgba(65, 190, 255, 0.3);
+
+}
+
+
+/* little speech triangle */
+
+.dialogue-box::before {
+
+    content: "";
+
+    position: absolute;
+
+    left: -18px;
+
+    top: 90px;
+
+    width: 30px;
+
+    height: 30px;
+
+    background: #05111e;
+
+    border-left: 2px solid #67cfff;
+
+    border-bottom: 2px solid #67cfff;
+
+    transform: rotate(45deg);
+
+}
+
+
+.dialogue-box h1 {
+
+    font-size: 28px;
+
+    margin-bottom: 15px;
+
+    color: #f3f8ff;
+
+}
+
+
+.dialogue-box p {
+
+    font-size: 17px;
+
+    line-height: 1.6;
+
+    margin-bottom: 10px;
+
+    color: #dcecff;
+
+}
+
+
+/* =========================================================
+   BUTTON COMMON
+========================================================= */
+
+button {
+
+    font-family: inherit;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease,
+        background 0.2s ease;
+
+}
+
+
+/* button:hover {
+
+     scale :1.05;
+
+} */
+
+
+/* =========================================================
+   CONTINUE BUTTON
+========================================================= */
+
+.continue-button {
+
+    display: block;
+
+    margin: 20px auto 0;
+
+    padding: 12px 45px;
+
+    border-radius: 30px;
+
+    border: 2px solid #e8f7ff;
+
+    background: #071523;
+
+    color: white;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    box-shadow:
+        0 0 8px #5ac8ff,
+        inset 0 0 10px rgba(55, 184, 255, 0.15);
+
+}
+
+
+/* =========================================================
+   RADIO SCREEN
+========================================================= */
+
+.radio-screen {
+
+    background:
+
+        linear-gradient(
+            rgba(2, 7, 13, 0.58),
+            rgba(2, 7, 13, 0.75)
+        ),
+
+        url("../ASSETS/IMAGES/Radiobg.jpg");
+
+    background-size: cover;
+
+    background-position: center;
+
+}
+
+
+/* =========================================================
+   RADIO IMAGE
+========================================================= */
+
+.radio-image-container {
+
+    position: absolute;
+
+    z-index: 2;
+
+    right: 5%;
+
+    bottom: 8%;
+
+    width: 430px;
+
+}
+
+
+.radio-image {
+
+    width: 100%;
+
+    filter:
+        drop-shadow(0 0 25px rgba(255, 148, 42, 0.4));
+
+}
+
+
+/* =========================================================
+   RADIO TITLE
+========================================================= */
+
+.radio-title {
+
+    position: absolute;
+
+    z-index: 5;
+
+    left: 50%;
+
+    top: 13%;
+
+    transform: translateX(-50%);
+
+    text-align: center;
+
+}
+
+
+.antenna-icon {
+
+    font-size: 55px;
+
+    margin-bottom: -8px;
+
+    color: white;
+
+}
+
+
+.radio-title h1 {
+
+    font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+
+    font-size: 78px;
+
+    letter-spacing: 5px;
+
+    color: white;
+
+    text-shadow:
+        0 0 5px rgb(74, 194, 235),
+        0 0 20px rgba(255,255,255,0.5);
+
+}
+
+
+.radio-title p {
+
+    font-size: 18px;
+
+    margin-top: 3px;
+
+    color: #e9f4ff;
+
+}
+
+
+/* =========================================================
+   PLAY BUTTON
+========================================================= */
+
+.play-button {
+
+    position: absolute;
+
+    z-index: 6;
+
+    left: 50%;
+
+    top: 47%;
+
+    transform: translate(-50%, -50%);
+
+    width: 205px;
+
+    height: 65px;
+
+    border-radius: 35px;
+
+    border: 2px solid #e6f8ff;
+
+    background: rgba(3, 15, 28, 0.9);
+
+    color: white;
+
+    font-size: 23px;
+
+    font-weight: bold;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 12px;
+
+    box-shadow:
+        0 0 8px #62d2ff,
+        0 0 30px rgba(55, 190, 255, 0.5);
+
+}
+
+
+.play-button:hover {
+
+    box-shadow:
+        0 0 15px #62d2ff,
+        0 0 45px rgba(55, 190, 255, 0.7);
+
+}
+
+
+.play-icon {
+
+    font-size: 20px;
+
+}
+
+
+/* =========================================================
+   SOUND EFFECT
+========================================================= */
+
+.sound-effect {
+
+    position: absolute;
+
+    z-index: 7;
+
+    left: 31%;
+
+    top: 49%;
+
+    transform: translate(-50%, -50%);
+
+    opacity: 0;
+
+    pointer-events: none;
+
+    transition: opacity 0.3s ease;
+
+}
+
+
+.sound-effect.active {
+
+    opacity: 1;
+
+}
+
+
+.sound-text {
+
+    color: #ffc45c;
+
+    font-family: cursive;
+
+    font-size: 28px;
+
+    font-weight: bold;
+
+    text-shadow:
+        0 0 8px #ff9d2e;
+
+    transform: rotate(-8deg);
+
+}
+
+
+.sound-waves {
+
+    margin-top: 10px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 4px;
+
+}
+
+
+.sound-waves span {
+
+    display: block;
+
+    width: 4px;
+
+    height: 20px;
+
+    background: #ffc04d;
+
+    box-shadow: 0 0 7px #ff9d2e;
+
+}
+
+
+.sound-waves span:nth-child(2),
+.sound-waves span:nth-child(9) {
+
+    height: 35px;
+
+}
+
+
+.sound-waves span:nth-child(3),
+.sound-waves span:nth-child(8) {
+
+    height: 50px;
+
+}
+
+
+.sound-waves span:nth-child(4),
+.sound-waves span:nth-child(7) {
+
+    height: 65px;
+
+}
+
+
+.sound-waves span:nth-child(5) {
+
+    height: 80px;
+
+}
+
+
+.sound-waves span:nth-child(6) {
+
+    height: 55px;
+
+}
+
+
+/* =========================================================
+   HINT BUTTON
+========================================================= */
+
+.hint-button {
+
+    position: absolute;
+
+    z-index: 8;
+
+    left: 8%;
+
+    bottom: 15%;
+
+    padding: 12px 30px;
+
+    border-radius: 25px;
+
+    background: rgba(4, 18, 31, 0.95);
+
+    border: 2px solid #65cfff;
+
+    color: white;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    box-shadow:
+        0 0 10px rgba(70, 199, 255, 0.6);
+
+}
+
+
+/* =========================================================
+   HINT IMAGE
+========================================================= */
+
+.hint-box {
+
+    position: absolute;
+
+    z-index: 20;
+
+    left: 17%;
+
+    bottom: 11%;
+
+    width: 250px;
+
+    padding: 8px;
+
+    background: rgba(2, 10, 18, 0.95);
+
+    border: 2px solid #65cfff;
+
+    border-radius: 10px;
+
+    box-shadow:
+        0 0 20px rgba(65, 200, 255, 0.5);
+
+    display: none;
+
+}
+
+
+.hint-box.show {
+
+    display: block;
+
+    animation: hintAppear 0.4s ease;
+
+}
+
+
+.hint-box img {
+
+    width: 100%;
+
+    display: block;
+
+    border-radius: 5px;
+
+}
+
+
+@keyframes hintAppear {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateX(-20px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateX(0);
+
+    }
+
+}
+     @keyframes floatEva {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-8px);
+    }
+
+}
+
+
+/* =========================================================
+   ANSWER AREA
+========================================================= */
+
+.answer-area {
+
+    position: absolute;
+
+    z-index: 10;
+
+    left: 50%;
+
+    bottom: 13%;
+
+    transform: translateX(-50%);
+
+    width: 470px;
+
+    height: 55px;
+
+    display: flex;
+
+}
+
+
+.answer-area input {
+
+    flex: 1;
+
+    border: 2px solid #e9f8ff;
+
+    border-right: none;
+
+    border-radius: 15px 0 0 15px;
+
+    outline: none;
+
+    padding: 0 20px;
+
+    background: rgba(4, 17, 30, 0.95);
+
+    color: white;
+
+    font-size: 16px;
+
+    box-shadow:
+        0 0 10px rgba(90, 205, 255, 0.4);
+
+}
+
+
+.answer-area input::placeholder {
+
+    color: #a8bfd0;
+
+}
+
+
+.answer-area button {
+
+    width: 110px;
+
+    border: 2px solid white;
+
+    border-radius: 0 15px 15px 0;
+
+    background: white;
+
+    color: #091522;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+}
+
+
+/* =========================================================
+   SUCCESS
+========================================================= */
+
+.success-message {
+
+    position: absolute;
+
+    z-index: 10;
+
+    left: 50%;
+
+    bottom: 7%;
+
+    transform: translateX(-50%);
+
+    color: #72ffae;
+
+    font-size: 15px;
+
+    font-weight: bold;
+
+    display: none;
+
+    text-shadow:
+        0 0 8px rgba(73, 255, 145, 0.6);
+
+}
+
+
+.success-message.show {
+
+    display: block;
+
+}
+
+
+/* =========================================================
+   NEXT LEVEL
+========================================================= */
+
+.next-level-area {
+
+    position: absolute;
+
+    z-index: 30;
+
+    inset: 0;
+
+    display: none;
+
+    background:
+        rgba(1, 7, 13, 0.75);
+
+    align-items: center;
+
+    justify-content: center;
+
+}
+
+
+.next-level-area.show {
+
+    display: flex;
+
+    animation: fadeIn 0.6s ease;
+
+}
+
+
+.next-level-content {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 25px;
+
+}
+
+
+.eva-small {
+
+    width: 220px;
+
+    max-height: 350px;
+
+    object-fit: contain;
+
+    filter:
+        drop-shadow(0 0 20px rgba(73, 192, 255, 0.6));
+
+}
+
+
+.next-level-dialogue {
+
+    width: 360px;
+
+    padding: 25px;
+
+    background: rgba(4, 17, 29, 0.96);
+
+    border: 2px solid #65cfff;
+
+    border-radius: 15px;
+
+    box-shadow:
+        0 0 25px rgba(65, 200, 255, 0.5);
+
+}
+
+
+.next-level-dialogue h2 {
+
+    font-size: 27px;
+
+    margin-bottom: 10px;
+
+}
+
+
+.next-level-dialogue p {
+
+    color: #d6e9f7;
+
+    line-height: 1.5;
+
+    margin-bottom: 20px;
+
+}
+
+
+.next-level-dialogue button {
+
+    padding: 13px 25px;
+
+    border-radius: 25px;
+
+    border: 2px solid white;
+
+    background: #071827;
+
+    color: white;
+
+    font-weight: bold;
+
+    box-shadow:
+        0 0 12px rgba(74, 200, 255, 0.7);
+
+}
+
+
+@keyframes fadeIn {
+
+    from {
+
+        opacity: 0;
+
+    }
+
+    to {
+
+        opacity: 1;
+
+    }
+
+}
+
+/* =========================================================
+   NEXT LEVEL BUTTON
+========================================================= */
+
+.next-level-button {
+    display: inline-block;
+    margin-top: 5px;
+    padding: 12px 28px;
+
+    background: transparent;
+    color: #65cfff;
+
+    border: 2px solid #65cfff;
+    border-radius: 25px;
+
+    font-size: 15px;
+    font-weight: bold;
+    text-decoration: none;
+    text-transform: uppercase;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 0 8px rgba(101, 207, 255, 0.8),
+        0 0 20px rgba(101, 207, 255, 0.4);
+
+    transition: all 0.3s ease;
+}
+
+
+/* =========================================================
+   HOVER
+========================================================= */
+
+.next-level-button:hover {
+
+    background: #65cfff;
+    color: #071827;
+
+    box-shadow:
+        0 0 10px #65cfff,
+        0 0 25px #65cfff,
+        0 0 45px rgba(101, 207, 255, 0.8);
+
+    transform: scale(1.05);
+
+}
+
+
+/* =========================================================
+   CLICK
+========================================================= */
+
+.next-level-button:active {
+
+    transform: scale(0.95);
+
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 900px) {
+
+    .intro-content {
+
+        gap: 15px;
+
+    }
+
+    .eva-container {
+
+        width: 250px;
+
+    }
+
+    .eva-character {
+
+        width: 250px;
+
+    }
+
+    .dialogue-box {
+
+        width: 380px;
+
+    }
+
+    .radio-image-container {
+
+        width: 320px;
+
+    }
+
+}
+
+
+@media (max-width: 650px) {
+
+    .intro-content {
+
+        flex-direction: column;
+
+        justify-content: center;
+
+    }
+
+    .eva-container {
+
+        height: 280px;
+
+    }
+
+    .eva-character {
+
+        max-height: 280px;
+
+    }
+
+    .dialogue-box {
+
+        width: 90%;
+
+    }
+
+    .radio-title h1 {
+
+        font-size: 55px;
+
+    }
+
+    .radio-image-container {
+
+        width: 260px;
+
+        right: 50%;
+
+        transform: translateX(50%);
+
+        bottom: 5%;
+
+    }
+
+    .answer-area {
+
+        width: 90%;
+
+    }
+
+}

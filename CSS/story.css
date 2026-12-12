@@ -1,0 +1,811 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+body {
+    width: 100%;
+    min-height: 100vh;
+
+    background: #000;
+    color: white;
+
+    font-family: Georgia, "Times New Roman", serif;
+
+    overflow: hidden;
+}
+
+
+/* 
+   BACKGROUND IMAGE
+ */
+
+.bg-image {
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background-image: url("../ASSETS/IMAGES/storybg1.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    z-index: -3;
+}
+
+
+/* 
+   DARK OVERLAY
+*/
+
+.overlay {
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background:
+        linear-gradient(
+            rgba(0, 0, 0, 0.25),
+            rgba(0, 0, 0, 0.65)
+        );
+
+    z-index: -2;
+
+    pointer-events: none;
+}
+
+
+/* 
+   NAVBAR
+*/
+
+.navbar {
+    width: 100%;
+    height: 100px;
+
+    padding: 15px 55px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    position: relative;
+    z-index: 10;
+
+    background: linear-gradient(
+        to bottom,
+        rgba(0, 0, 0, 0.75),
+        transparent
+    );
+}
+
+
+/* 
+   LOGO
+ */
+
+.logo img {
+    width: 250px;
+    height: auto;
+
+    display: block;
+
+    position: relative;
+    left: -15px;
+    top: -8px;
+
+    /*filter:
+        drop-shadow(0 0 5px rgba(255, 0, 0, 0.4))
+        drop-shadow(0 0 15px rgba(255, 0, 0, 0.6));*/
+}
+
+
+/*
+   NAVIGATION
+ */
+
+.navbar nav {
+    display: flex;
+
+    align-items: center;
+
+    gap: 42px;
+}
+
+
+.navbar nav a {
+    color: white;
+
+    text-decoration: none;
+
+    /*font-family: Arial, sans-serif;*/
+
+    font-size: 17px;
+
+    POSITION: relative;
+
+    font-family:
+        Georgia,
+        "Times New Roman",
+        serif;
+
+
+    font-weight: 600;
+
+    letter-spacing: 1px;
+
+    transition: 0.3s ease;
+
+    /*text-shadow:
+        0 0 5px black,
+        0 0 10px black;*/
+}
+
+
+.navbar nav a:hover {
+    color: #ff3030;
+
+    text-shadow:
+        0 0 5px red,
+        0 0 15px red,
+        0 0 25px red;
+}
+
+.nav-links a::after {
+
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+    bottom: -8px;
+
+    width: 0;
+
+    height: 2px;
+
+    background: #ff2020;
+
+    box-shadow:
+        0 0 8px red;
+
+    transition:
+        width 0.3s ease;
+}
+
+.nav-links a:hover::after,
+.nav-links a.active::after {
+
+    width: 100%;
+}
+
+
+.nav-links a:hover,
+.nav-links a.active {
+
+    color: #ff3030;
+
+    text-shadow:
+        0 0 8px red;
+}
+
+
+
+/*
+   START GAME BUTTON
+ */
+
+.start-btn {
+    padding: 12px 24px;
+
+    border: 1px solid #ff3030;
+
+    background: rgba(253, 4, 4, 0.35);
+
+    box-shadow:
+        0 0 10px rgba(255, 0, 0, 0.4);
+}
+
+
+.start-btn:hover {
+    background: #800000;
+
+    color: white !important;
+
+    box-shadow:
+        0 0 10px red,
+        0 0 25px red,
+        0 0 40px rgba(255, 0, 0, 0.7);
+}
+
+
+/* 
+   STORY CONTAINER
+ */
+
+.story-container {
+    width: 100%;
+
+    min-height: calc(100vh - 100px);
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 80px;
+
+    padding: 20px 6%;
+
+    position: relative;
+
+    z-index: 5;
+}
+
+/* TORN PAPER */
+
+ /* PAPER */
+
+.story-paper {
+    width: 430px;
+    min-height: 390px;
+
+    position: relative;
+
+    transform: rotate(-3deg);
+
+    animation: paperFloat 5s ease-in-out infinite;
+
+    /* PAPER BORDER SHADOW */
+    filter:
+        drop-shadow(0 20px 20px rgba(0, 0, 0, 0.8))
+        drop-shadow(0 0 8px rgba(0, 0, 0, 0.5));
+}
+
+
+/* TORN PAPER IMAGE */
+
+.story-paper img {
+    width: 100%;
+    height: 100%;
+
+    display: block;
+
+    object-fit: cover;
+}
+
+
+/* TEXT ON PAPER */
+
+.paper-text {
+    position: absolute;
+
+    top: 50%;
+    left: 50%;
+
+    width: 72%;
+
+    transform: translate(-50%, -50%);
+
+    text-align: center;
+
+    color: #2b2118;
+}
+
+
+/* HAWKINS */
+
+.paper-text h2 {
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: 34px;
+
+    letter-spacing: 6px;
+
+    margin-bottom: 5px;
+
+    color: #241810;
+
+    text-shadow:
+        1px 1px 1px rgba(0, 0, 0, 0.3);
+}
+
+
+/* 1986 */
+
+.paper-text h3 {
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: 22px;
+
+    letter-spacing: 5px;
+
+    margin-bottom: 20px;
+
+    color: #332015;
+}
+
+
+/* STORY TEXT */
+
+.paper-text p {
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: 16px;
+
+    line-height: 1.6;
+
+    margin-bottom: 16px;
+
+    text-align: left;
+
+    color: #302218;
+
+    text-shadow:
+        0.5px 0.5px 0 rgba(50, 30, 15, 0.35);
+}
+
+
+/* WARNING TEXT */
+
+.paper-text h4 {
+    margin-top: 25px;
+
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: 15px;
+
+    line-height: 1.5;
+
+    letter-spacing: 2px;
+
+    color: #641814;
+
+    text-shadow:
+        1px 1px 1px rgba(0, 0, 0, 0.3);
+}
+
+
+/* FLOATING PAPER */
+
+@keyframes paperFloat {
+
+    0% {
+        transform: rotate(-5deg) translateY(0);
+    }
+
+    50% {
+        transform: rotate(-2.5deg) translateY(-12px);
+    }
+
+    100% {
+        transform: rotate(-5deg) translateY(0);
+    }
+
+}
+
+
+/* 
+   STORY CONTENT
+ */
+
+.story-content {
+    width: 500px;
+
+    text-align: center;
+
+    animation: storyAppear 1.5s ease forwards;
+}
+
+
+/* 
+   STORY HEADING
+*/
+
+.story-content h1 {
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: 58px;
+
+    letter-spacing: 8px;
+
+    margin-bottom: 30px;
+
+    color: white;
+
+    text-shadow:
+        0 0 5px white,
+        0 0 15px rgba(255, 255, 255, 0.5),
+        0 0 30px rgba(255, 0, 0, 0.5);
+}
+
+
+/*
+   STORY PARAGRAPHS
+ */
+
+.story-content p {
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: 17px;
+
+    line-height: 1.8;
+
+    color: #eeeeee;
+
+    margin-bottom: 20px;
+
+    text-shadow:
+        0 2px 5px black,
+        0 0 10px black;
+}
+
+
+/* 
+   RED DANGER TEXT
+ */
+
+.story-content .danger-text {
+    color: #f7f5f5;
+
+    font-weight: bold;
+
+    text-shadow:
+        0 0 5px rgb(255, 255, 255),
+        0 0 15px rgb(255, 255, 255),
+        0 0 30px rgba(255, 255, 255, 0.7);
+}
+
+/* 
+   NEXT BUTTON
+ */
+
+.next-btn {
+    display: inline-block;
+
+    margin-top: 15px;
+
+    padding: 14px 35px;
+
+    color: white;
+
+    text-decoration: none;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 16px;
+
+    border-radius: 8px;
+
+    letter-spacing: 2px;
+
+    border: 2px solid #ff3030;
+
+    /*background: rgb(13, 0, 0);*/
+
+    box-shadow:
+        0 0 10px rgba(255, 0, 0, 0.5);
+
+    transition: all 0.3s ease;
+}
+
+
+.next-btn:hover {
+    background: #8b0000;
+
+    box-shadow:
+        0 0 10px red,
+        0 0 25px red,
+        0 0 45px rgba(255, 0, 0, 0.8);
+
+    transform: translateX(5px);
+}
+
+
+/* 
+   STORY APPEAR ANIMATION
+ */
+
+@keyframes storyAppear {
+
+    from {
+        opacity: 0;
+
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+
+        transform: translateY(0);
+    }
+
+}
+
+
+/* 
+   RED GLOWING PARTICLES
+ */
+
+.red-particles {
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    overflow: hidden;
+
+    pointer-events: none;
+
+    z-index: 3;
+}
+
+
+.red-particles span {
+    position: absolute;
+
+    bottom: -10px;
+
+    width: 3px;
+    height: 3px;
+
+    border-radius: 50%;
+
+    background: #ff2020;
+
+    box-shadow:
+        0 0 5px red,
+        0 0 12px red,
+        0 0 20px rgba(255, 0, 0, 0.8);
+
+    opacity: 0;
+
+    animation: redFly linear infinite;
+}
+
+
+/* 
+   PARTICLE POSITIONS
+ */
+
+.red-particles span:nth-child(1) {
+    left: 5%;
+    animation-duration: 7s;
+    animation-delay: 1s;
+}
+
+.red-particles span:nth-child(2) {
+    left: 12%;
+    animation-duration: 9s;
+    animation-delay: 3s;
+}
+
+.red-particles span:nth-child(3) {
+    left: 20%;
+    animation-duration: 6s;
+    animation-delay: 2s;
+}
+
+.red-particles span:nth-child(4) {
+    left: 28%;
+    animation-duration: 8s;
+    animation-delay: 4s;
+}
+
+.red-particles span:nth-child(5) {
+    left: 35%;
+    animation-duration: 10s;
+    animation-delay: 1s;
+}
+
+.red-particles span:nth-child(6) {
+    left: 43%;
+    animation-duration: 7s;
+    animation-delay: 5s;
+}
+
+.red-particles span:nth-child(7) {
+    left: 50%;
+    animation-duration: 9s;
+    animation-delay: 2s;
+}
+
+.red-particles span:nth-child(8) {
+    left: 58%;
+    animation-duration: 6s;
+    animation-delay: 4s;
+}
+
+.red-particles span:nth-child(9) {
+    left: 65%;
+    animation-duration: 8s;
+    animation-delay: 1s;
+}
+
+.red-particles span:nth-child(10) {
+    left: 72%;
+    animation-duration: 10s;
+    animation-delay: 3s;
+}
+
+.red-particles span:nth-child(11) {
+    left: 79%;
+    animation-duration: 7s;
+    animation-delay: 5s;
+}
+
+.red-particles span:nth-child(12) {
+    left: 85%;
+    animation-duration: 9s;
+    animation-delay: 2s;
+}
+
+.red-particles span:nth-child(13) {
+    left: 90%;
+    animation-duration: 6s;
+    animation-delay: 4s;
+}
+
+.red-particles span:nth-child(14) {
+    left: 95%;
+    animation-duration: 8s;
+    animation-delay: 1s;
+}
+
+.red-particles span:nth-child(15) {
+    left: 48%;
+    animation-duration: 11s;
+    animation-delay: 6s;
+}
+
+
+/* 
+   PARTICLE ANIMATION
+ */
+
+@keyframes redFly {
+
+    0% {
+        bottom: -10px;
+
+        transform:
+            translateX(0)
+            scale(0.5);
+
+        opacity: 0;
+    }
+
+    10% {
+        opacity: 0.8;
+    }
+
+    50% {
+        transform:
+            translateX(80px)
+            scale(1.2);
+
+        opacity: 1;
+    }
+
+    90% {
+        opacity: 0.6;
+    }
+
+    100% {
+        bottom: 110%;
+
+        transform:
+            translateX(-80px)
+            scale(0.4);
+
+        opacity: 0;
+    }
+
+}
+
+
+/* 
+   RESPONSIVE
+ */
+
+@media (max-width: 900px) {
+
+    body {
+        overflow-y: auto;
+    }
+
+    .navbar {
+        height: auto;
+
+        padding: 15px 25px;
+
+        flex-direction: column;
+
+        gap: 20px;
+    }
+
+    .navbar nav {
+        gap: 15px;
+
+        flex-wrap: wrap;
+
+        justify-content: center;
+    }
+
+    .story-container {
+        flex-direction: column;
+
+        gap: 50px;
+
+        padding: 40px 20px;
+    }
+
+    .story-paper {
+        width: 90%;
+
+        max-width: 430px;
+    }
+
+    .story-content {
+        width: 90%;
+
+        max-width: 500px;
+    }
+
+    .story-content h1 {
+        font-size: 42px;
+    }
+
+}
+
+@media (max-width: 500px) {
+
+    .story-content h1 {
+        font-size: 32px;
+    }
+
+    .story-content p {
+        font-size: 15px;
+    }
+
+    .paper-text h2 {
+        font-size: 28px;
+    }
+
+    .paper-text h3 {
+        font-size: 18px;
+    }
+
+    .paper-text p {
+        font-size: 14px;
+    }
+
+    .paper-text h4 {
+        font-size: 13px;
+    }
+
+}
+
+.sound-icon {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    cursor: pointer;
+    z-index: 1000;
+}

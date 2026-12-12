@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>You Escaped</title>
+
+    <link rel="stylesheet" href="../CSS/escape.css">
+</head>
+
+<body>
+
+    <span class="sound-icon">🔈</span>
+    <div>
+        <audio id="backgroundMusic" loop>
+    <source src="../ASSETS/SOUNDS/Never.mp4" type="audio/mp4">
+</audio>
+
+<script>
+const music = document.getElementById("backgroundMusic");
+
+music.volume = 0.5;
+
+document.addEventListener("click", function() {
+    music.play();
+}, { once: true });
+</script>
+    </div>
+    <!-- Background -->
+    <div class="bg-image"></div>
+
+    <!-- Dark Overlay -->
+    <div class="overlay"></div>
+
+    <!-- Red Particles -->
+    <div class="red-particles">
+
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+
+    </div>
+
+<!-- Blue Particles -->
+<div class="blue-particles">
+
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+     <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+
+</div>
+    <!-- Victory Section -->
+    <main class="victory-container">
+
+        <div class="victory-content">
+
+            <div class="victory-logo">
+                <img src="../ASSETS/LOGO/UPSIDE DOWN LOGO.png"
+                     alt="The Upside Down Escape Room">
+            </div>
+
+            <h1 class="pop-text">YOU ESCAPED!</h1>
+
+            <p>
+                You closed the portal and saved Hawkins.
+            </p>
+
+            <p>
+                Well done, hero!
+            </p><br><br>
+
+           
+
+            <div class="victory-buttons">
+
+                <a href="../PAGES/escaperoom.html" class="play-again-btn">
+                    Play Again
+                </a>
+
+                <a href="../PAGES/index (1).html" class="home-btn">
+                    Back to Home
+                </a>
+
+            </div>
+
+        </div>
+
+    </main>
+
+</body>
+
+</html>

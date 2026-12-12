@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>The Upside Down - Escape Room</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Montserrat:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../CSS/style.css">
+
+    
+
+</head>
+
+
+<body>
+
+    <!--BACKGROUND MUSIC-->
+
+    <audio id="backgroundMusic" autoplay loop>
+    <source src="../ASSETS/SOUNDS/background-music.mp3
+    " type="audio/mpeg">
+    </audio>
+
+    <script>
+        const music = document.getElementById("backgroundMusic");
+
+        music.volume = 0.8;
+
+        window.addEventListener("load", function () {
+            music.play().catch(() => {
+                // Autoplay blocked
+            });
+        });
+
+        document.addEventListener("click", function () {
+            music.play();
+        }, { once: true });
+    </script>
+
+    <!--BACKGROUND VIDEO-->
+
+    <video class="background-video"
+           autoplay
+           muted
+           loop
+           playsinline>
+
+        <source src="../ASSETS/VIDEO/BACKGROUND.mp4"
+            type="video/mp4">
+
+    </video>
+
+
+    <!--RED FLYING PARTCLES-->
+
+    <div class="red-particles">
+
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>   
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+
+    </div>
+
+    <!--DARK OVERLAY-->
+
+    <div class="video-overlay"></div>
+
+
+
+    <!--HOME PAGE-->
+
+    <div class="home-page">
+
+
+        <!--NAVIGATION BAR-->
+
+        <header class="navbar">
+
+
+            <!-- LOGO -->
+
+            <div class="logo">
+
+            <img src="../ASSETS/LOGO/UPSIDE DOWN LOGO.png" alt="Logo">
+
+            </div>
+
+            
+        </header>
+
+
+
+        <!--MAIN CONTENT-->
+
+        <div class="main-content">
+
+            <h1>
+
+                Something is wrong in
+                <br>
+                Hawkins...
+
+            </h1>
+
+
+
+            <p>
+
+                A message from the other side has been found.
+                <br>
+
+                Can you solve the mystery and escape
+                <br>
+
+                before it's too late?
+
+            </p>
+
+
+            <br>
+            <br>
+
+            <!--<button class="escape-button" 
+                    onclick="startGame()">
+
+                Start the Escape
+
+            </button> -->
+        <a href="story.html" class="escape-button">
+    Start the Escape
+        </a>
+
+
+        </div>
+
+
+    </div>
+
+
+</body>
+
+</html>

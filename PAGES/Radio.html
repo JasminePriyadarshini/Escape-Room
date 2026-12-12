@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Radio | Stranger Things Escape Room</title>
+
+    <link rel="stylesheet" href="../CSS/Radio.css">
+</head>
+
+<body>
+
+
+    <!-- =====================================================
+         SCREEN 1 : EVA INTRO
+    ====================================================== -->
+
+    <section id="introScreen" class="screen intro-screen">
+
+        <div class="intro-content">
+
+            <!-- EVA CHARACTER -->
+            <div class="eva-container">
+                <img src="../CHARACTERS/eva.png" alt="Eva" class="eva-character">
+            </div>
+
+            <!-- TEXT BOX -->
+            <div class="dialogue-box">
+
+                <h1>Hello! I'm Eva 👋</h1>
+
+                <p>
+                    
+                    Welcome to Level 2.
+
+                    A secret message is hidden in the radio transmission.
+
+                    Press PLAY and listen carefully to the Morse code signal.
+                    Use the Hint button if you get stuck.
+
+                    Decode the message and enter your answer below to continue.
+
+                </p>
+
+
+                <button id="continueButton" class="continue-button">
+                    CONTINUE
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         SCREEN 2 : RADIO GAME
+    ====================================================== -->
+
+    <section id="radioScreen" class="screen radio-screen">
+
+       
+
+        <!-- RADIO TITLE -->
+        <div class="radio-title">
+
+
+            <h1>RADIO</h1>
+
+            <p>Listen carefully...</p>
+
+        </div>
+
+
+        <!-- PLAY BUTTON -->
+        <button id="playButton" class="play-button">
+
+            <span class="play-icon">▶</span>
+
+            <span>PLAY</span>
+
+        </button>
+
+
+        <!-- SOUND VISUALIZER -->
+        <div id="soundEffect" class="sound-effect">
+
+            <div class="sound-text">
+                BEEP...<br>
+                BEEP...
+            </div>
+
+            <div class="sound-waves">
+
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </div>
+
+        </div>
+
+
+        <!-- HINT BUTTON -->
+        <button id="hintButton" class="hint-button">
+            HINT
+        </button>
+
+
+        <!-- HINT IMAGE -->
+        <div id="hintBox" class="hint-box">
+
+            <img src="../ASSETS/IMAGES/morsecode.jpeg"
+                 alt="Radio Hint">
+
+        </div>
+
+
+        <!-- ANSWER AREA -->
+        <div class="answer-area">
+
+            <input
+                type="text"
+                id="answerInput"
+                placeholder="Enter your answer..."
+                autocomplete="off"
+            >
+
+            <button id="enterButton">
+                ENTER
+            </button>
+
+        </div>
+
+
+        <!-- SUCCESS MESSAGE -->
+        <div id="successMessage" class="success-message">
+
+            ✓ CORRECT! THE GATE CAN BE OPENED...
+
+        </div>
+
+
+
+
+        <!-- NEXT LEVEL AREA -->
+        <div id="nextLevelArea" class="next-level-area">
+
+            <div class="next-level-content">
+
+                <img
+                    src="../CHARACTERS/eva.png"
+                    alt="Eva"
+                    class="eva-small"
+                >
+
+                <div class="next-level-dialogue">
+
+                    <h2>Well done!</h2>
+
+                    <p>
+                        You found the hidden clue.
+                        The gate is waiting...
+                    </p>
+                    
+
+                    <a href="../PAGES/puzzle.html"
+                       class="next-level-button">
+                        GO TO NEXT LEVEL
+                    </a>
+                    
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- AUDIO -->
+        <audio id="radioBeep">
+
+            <source
+                src="../ASSETS/SOUNDS/morsecode.mp3"
+                type="audio/mpeg"
+            >
+
+        </audio>
+
+    </section>
+
+
+    <script src="../JS/Radio.js"></script>
+
+</body>
+</html>

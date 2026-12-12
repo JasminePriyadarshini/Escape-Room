@@ -1,0 +1,1550 @@
+/* =========================================
+   RESET
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+}
+
+body {
+    overflow: hidden;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #000;
+    color: white;
+}
+
+
+/* =========================================
+   BACKGROUND
+========================================= 
+
+.background {
+    position: fixed;
+    inset: 0;
+
+    background-image: url("../ASSETS/IMAGES/TheWall.png");
+    background-size: cover;
+    background-position: center;
+
+    z-index: -3;
+}*/
+
+/* ==========================================
+   BACKGROUND VIDEO
+========================================== */
+
+.background-video {
+
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    z-index: -5;
+
+}
+s
+
+.dark-overlay {
+    position: fixed;
+    inset: 0;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(0, 0, 0, 0.55),
+            rgba(0, 0, 0, 0.25),
+            rgba(0, 0, 0, 0.65)
+        );
+
+    z-index: -2;
+}
+
+
+/* =========================================
+   NAVBAR
+========================================= */
+
+.navbar {
+    position: fixed;
+    top: 0;
+    right: 0;
+
+    width: 100%;
+    height: 85px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 45px;
+
+    /*background: rgba(0, 0, 0, 0.45);
+
+    border-bottom: 1px solid rgba(255, 0, 0, 0.25);
+
+    backdrop-filter: blur(5px);*/
+
+    z-index: 100;
+}
+
+
+/* LOGO */
+
+.logo-link {
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    width: 205px;
+    height: auto;
+
+    display: block;
+}
+
+
+/* NAV LINKS */
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 38px;
+}
+
+.nav-links a {
+    position: relative;
+
+    color: white;
+    text-decoration: none;
+
+    font-size: 17px;
+    font-weight: 500;
+
+    transition: 0.3s ease;
+
+   font-family:
+        Georgia,
+        "Times New Roman",
+        serif;
+}
+
+.nav-links a:hover {
+    color: #ff2020;
+
+    text-shadow:
+        0 0 5px red,
+        0 0 15px red,
+        0 0 25px red;
+}
+
+
+/* UNDERLINE 
+
+.nav-links a::after {
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+    bottom: -8px;
+
+    width: 0;
+    height: 2px;
+
+    background: #ff2020;
+
+    box-shadow: 0 0 8px red;
+
+    transition: width 0.3s ease;
+}
+
+.nav-links a:hover::after,
+.nav-links a.active::after {
+    width: 100%;
+}*/
+
+
+/* START GAME 
+
+.start-game {
+    padding: 12px 22px;
+
+    color: white;
+    text-decoration: none;
+
+    border: 1px solid #ff2020;
+
+    background: rgba(255, 0, 0, 0.08);
+
+    box-shadow:
+        0 0 10px rgba(255, 0, 0, 0.25);
+
+    transition: 0.3s ease;
+}
+
+.start-game:hover {
+    background: #ff2020;
+
+    box-shadow:
+        0 0 20px rgba(255, 0, 0, 0.7);
+}*/
+
+
+/* =========================================
+   HELP BUTTON
+========================================= */
+
+.help-toggle {
+    display: none;
+}
+
+.help-button {
+    position: fixed;
+
+    right: 30px;
+    bottom: 30px;
+
+    width: 48px;
+    height: 48px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #111;
+
+    border: 2px solid #ff2020;
+
+    color: white;
+
+    font-size: 24px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    z-index: 200;
+
+    box-shadow:
+        0 0 10px red,
+        0 0 25px rgba(255, 0, 0, 0.4);
+
+    transition: 0.3s ease;
+}
+
+.help-button:hover {
+    background: #ff2020;
+    transform: scale(1.08);
+}
+
+
+/* HELP BOX */
+
+.help-box {
+    position: fixed;
+
+    right: 30px;
+    bottom: 90px;
+
+    width: 330px;
+
+    padding: 25px;
+
+    background: rgba(0, 0, 0, 0.95);
+
+    border: 1px solid #ff2020;
+
+    box-shadow:
+        0 0 20px rgba(255, 0, 0, 0.4);
+
+    opacity: 0;
+    visibility: hidden;
+
+    transform: translateY(15px);
+
+    transition: 0.3s ease;
+
+    z-index: 199;
+}
+
+.help-toggle:checked ~ .help-box {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.close-help {
+    position: absolute;
+
+    top: 8px;
+    right: 14px;
+
+    font-size: 25px;
+
+    color: #ff2020;
+
+    cursor: pointer;
+}
+
+.help-box h2 {
+    color: #ff2020;
+    margin-bottom: 15px;
+}
+
+.help-box p {
+    margin: 10px 0;
+    line-height: 1.5;
+}
+
+.help-warning {
+    margin-top: 18px;
+
+    color: #ff2020;
+}
+
+
+/* =========================================
+   JASMINE INTRO
+========================================= */
+
+.jasmine-intro {
+    position: fixed;
+
+    inset: 0;
+
+    width: 100%;
+    height: 100vh;
+
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+
+    z-index: 40;
+
+    background: rgba(0, 0, 0, 0.25);
+
+    opacity: 1;
+    visibility: visible;
+
+    transition:
+        opacity 1.3s ease,
+        visibility 1.3s ease;
+}
+
+
+/* AFTER INTRO */
+
+.jasmine-intro.hide {
+    opacity: 0;
+    visibility: hidden;
+}
+
+
+/* =========================================
+   JASMINE + DIALOGUE CONTAINER
+========================================= */
+
+.jasmine-container {
+    position: relative;
+
+    width: 100%;
+    height: calc(100vh - 85px);
+
+    display: flex;
+
+    align-items: flex-end;
+    justify-content: center;
+
+    gap: 45px;
+}
+
+/* =========================================
+   JASMINE FRAME
+========================================= */
+
+.jasmine-frame {
+    position: relative;
+
+    width: 520px;
+    height: calc(100vh - 85px);
+
+    overflow: hidden;
+
+    flex-shrink: 0;
+
+    align-self: flex-end;
+}
+
+
+/* =========================================
+   JASMINE CHARACTER
+========================================= */
+
+.jasmine {
+    position: absolute;
+
+    /*
+       Height ke according character fit hoga.
+       Isse head cut nahi hoga.
+    */
+    height: 100%;
+
+    width: auto;
+
+    max-width: none;
+
+    /*
+       Center
+    */
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    /*
+       IMPORTANT
+       Character exactly bottom se connected
+    */
+    bottom: 0;
+
+    top: auto;
+
+    display: block;
+
+    opacity: 0;
+
+    filter:
+        drop-shadow(
+            0 0 20px rgba(255, 0, 0, 0.35)
+        );
+
+    animation:
+        jasmineAppear 1.4s ease forwards;
+}
+
+
+/* =========================================
+   JASMINE APPEAR
+========================================= */
+
+@keyframes jasmineAppear {
+
+    from {
+        opacity: 0;
+
+        transform:
+            translateX(-50%)
+            translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+
+        transform:
+            translateX(-50%)
+            translateY(0);
+    }
+}
+
+/* =========================================
+   DIALOGUE BOX
+========================================= */
+
+.dialogue-box {
+
+    width: 520px;
+
+    min-height: 180px;
+
+    margin-bottom: 150px;
+
+    padding: 30px;
+
+    background: rgba(0, 0, 0, 0.9);
+
+    border: 2px solid #ff2020;
+
+    box-shadow:
+        0 0 10px rgba(255, 0, 0, 0.6),
+        0 0 30px rgba(255, 0, 0, 0.25);
+
+    opacity: 0;
+
+    animation:
+        dialogueAppear 1.4s ease forwards;
+}
+
+
+/* DIALOGUE ENTRY */
+
+@keyframes dialogueAppear {
+
+    from {
+        opacity: 0;
+        transform: translateX(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+
+/* SPEAKER */
+
+.speaker {
+
+    color: #ff2020;
+
+    font-size: 22px;
+
+    font-weight: bold;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 15px;
+}
+
+
+/* DIALOGUE TEXT */
+
+.dialogue-box p {
+
+    color: white;
+
+    font-size: 20px;
+
+    line-height: 1.6;
+}
+
+
+/* =========================================
+   WALL PUZZLE
+========================================= */
+
+.wall-puzzle {
+
+    position: relative;
+
+    width: 100%;
+    min-height: 100vh;
+
+    padding-top: 120px;
+    padding-bottom: 50px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    opacity: 0;
+    visibility: hidden;
+
+    transform: translateY(30px);
+
+    transition:
+        opacity 1s ease,
+        transform 1s ease,
+        visibility 1s ease;
+
+    z-index: 10;
+}
+
+
+.wall-puzzle.show {
+
+    opacity: 1;
+
+    visibility: visible;
+
+    transform: translateY(0);
+}
+
+
+/* =========================================
+   GAME HEADER
+========================================= */
+
+.game-header {
+    text-align: center;
+    color: white;
+    text-shadow:
+        0 0 10px rgb(247, 246, 246),
+        0 0 30px rgba(253, 250, 250, 0.5);
+}
+
+
+
+
+
+.puzzle-number {
+
+    color: #ff2020;
+
+    font-size: 14px;
+
+    letter-spacing: 4px;
+
+    margin-bottom: 8px;
+}
+
+.game-header h1 {
+
+    font-size: 55px;
+
+    letter-spacing: 8px;
+
+    text-shadow:
+        0 0 10px red,
+        0 0 30px rgba(255, 0, 0, 0.5);
+}
+
+.subtitle {
+
+    margin-top: 8px;
+
+    color: #ccc;
+
+    font-size: 16px;
+}
+
+
+/* =========================================
+   ALPHABET WALL
+========================================= */
+
+.alphabet-wall {
+
+    width: 80%;
+
+    max-width: 900px;
+
+    margin-top: 40px;
+
+    padding: 30px;
+
+    background: rgba(0, 0, 0, 0.65);
+
+    border: 1px solid rgba(255, 0, 0, 0.4);
+
+    box-shadow:
+        0 0 25px rgba(255, 0, 0, 0.2);
+}
+
+.wall-title {
+
+    text-align: center;
+
+    color: #ff2020;
+
+    letter-spacing: 4px;
+
+    margin-bottom: 30px;
+
+    font-weight: bold;
+}
+
+
+/* LETTER GRID */
+
+.letters {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(13, 1fr);
+
+    gap: 20px;
+
+    justify-items: center;
+}
+
+
+/* LETTER */
+
+.letters span {
+
+    width: 42px;
+    height: 42px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    color: #aaa;
+
+    background: #111;
+
+    border: 1px solid #333;
+
+    font-weight: bold;
+
+    transition: 0.2s ease;
+}
+
+
+/* ACTIVE LETTER */
+
+.letters span.active {
+    color: white;
+
+    background: var(--light-color);
+
+    border-color: var(--light-color);
+
+    box-shadow:
+        0 0 10px var(--light-color),
+        0 0 25px var(--light-color),
+        0 0 50px var(--light-color),
+        0 0 80px var(--light-color);
+
+    transform: scale(1.3);
+
+    text-shadow:
+        0 0 10px white,
+        0 0 20px white;
+
+    animation: wallLightBlink 1s ease-in-out;
+}
+
+@keyframes wallLightBlink {
+
+    0% {
+        opacity: 0.2;
+        transform: scale(1);
+    }
+
+    20% {
+        opacity: 1;
+        transform: scale(1.35);
+    }
+
+    50% {
+        opacity: 1;
+        transform: scale(1.3);
+    }
+
+    80% {
+        opacity: 0.7;
+        transform: scale(1.15);
+    }
+
+    100% {
+        opacity: 0.2;
+        transform: scale(1);
+    }
+}
+
+
+/* =========================================
+   CLUE
+========================================= */
+
+.clue-box {
+
+    margin-top: 25px;
+
+    text-align: center;
+
+    padding: 18px 30px;
+
+    background: rgba(0, 0, 0, 0.7);
+
+    border-left: 3px solid #ff2020;
+}
+
+.clue-label {
+
+    color: #ff2020;
+
+    font-weight: bold;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 8px;
+}
+
+
+/* =========================================
+   ANSWER
+========================================= */
+
+.answer-area {
+
+    display: flex;
+
+    gap: 10px;
+
+    margin-top: 25px;
+}
+
+.answer-area input {
+
+    width: 300px;
+
+    padding: 14px;
+
+    background: rgba(0, 0, 0, 0.8);
+
+    border: 1px solid #555;
+
+    color: white;
+
+    outline: none;
+
+    font-size: 16px;
+
+    text-align: center;
+}
+
+.answer-area input:focus {
+
+    border-color: #ff2020;
+
+    box-shadow:
+        0 0 10px rgba(255, 0, 0, 0.4);
+}
+
+
+/* SUBMIT */
+
+.answer-area button {
+
+    padding: 14px 25px;
+
+    background: #ff2020;
+
+    border: none;
+
+    color: white;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+.answer-area button:hover {
+
+    background: #cc0000;
+
+    box-shadow:
+        0 0 15px red;
+}
+
+
+/* =========================================
+   GAME MESSAGE
+========================================= */
+
+#gameMessage {
+
+    margin-top: 20px;
+
+    min-height: 25px;
+
+    font-weight: bold;
+
+    letter-spacing: 1px;
+}
+
+
+/* =========================================
+   NEXT BUTTON
+=========================================
+
+.next-button {
+
+    display: none;
+
+    margin-top: 20px;
+
+    padding: 14px 30px;
+
+    background: transparent;
+
+    border: 1px solid #ff2020;
+
+    color: white;
+
+    cursor: pointer;
+
+    font-weight: bold;
+
+    transition: 0.3s ease;
+}
+
+.next-button:hover {
+
+    background: #ff2020;
+
+    box-shadow:
+        0 0 20px red;
+} */
+
+.next-button {
+    display: none;
+    margin: 20px auto 0;
+
+    padding: 12px 28px;
+
+    background: #ff2020;
+    color: #ffffff;
+
+    border: 2px solid #ff2020;
+    border-radius: 4px;
+
+    font-size: 16px;
+    font-weight: bold;
+    text-transform: uppercase;
+
+    cursor: pointer;
+    text-decoration: none;
+
+    box-shadow:
+        0 0 10px #ff2020,
+        0 0 25px rgba(255, 32, 32, 0.7);
+
+    transition: 0.3s ease;
+}
+
+.next-button:hover {
+    background: #ffffff;
+    color: #ff2020;
+
+    box-shadow:
+        0 0 15px #ff2020,
+        0 0 35px #ff2020;
+
+    transform: scale(1.05);
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 900px) {
+
+    .navbar {
+        padding: 0 20px;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .start-game {
+        display: none;
+    }
+
+    .jasmine-container {
+        gap: 10px;
+    }
+
+    .jasmine-frame {
+        width: 45%;
+    }
+
+    .jasmine {
+        width: 600px;
+    }
+
+    .dialogue-box {
+        width: 45%;
+        margin-bottom: 100px;
+    }
+
+    .letters {
+        grid-template-columns:
+            repeat(7, 1fr);
+    }
+}
+ /* ==========================================
+   PUZZLE FADE OUT
+========================================== */
+
+.wall-puzzle {
+    opacity: 1;
+    transition: opacity 0.8s ease,
+                transform 0.8s ease;
+}
+
+.wall-puzzle.puzzle-fade-out {
+    opacity: 0;
+    transform: scale(0.97);
+    pointer-events: none;
+}
+
+
+/* ==========================================
+   SUCCESS SCREEN
+========================================== */
+
+.success-screen {
+
+    position: fixed;
+
+    inset: 0;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    background:
+        radial-gradient(
+            circle at center,
+            rgba(120, 0, 0, 0.35),
+            rgba(0, 0, 0, 0.97) 70%
+        );
+
+    color: white;
+
+    opacity: 0;
+
+    visibility: hidden;
+
+    pointer-events: none;
+
+    transform: scale(1.05);
+
+    transition:
+        opacity 1s ease,
+        transform 1s ease,
+        visibility 1s ease;
+
+    z-index: 9999;
+}
+
+
+/* SHOW SUCCESS SCREEN */
+
+.success-screen.show {
+
+    opacity: 1;
+
+    visibility: visible;
+
+    pointer-events: auto;
+
+    transform: scale(1);
+
+}
+
+
+/* ==========================================
+   PUZZLE SOLVED
+========================================== */
+
+.success-screen h1 {
+
+    margin: 0;
+
+    color: #ff1b2d;
+
+    font-size: clamp(40px, 6vw, 75px);
+
+    letter-spacing: 5px;
+
+    text-shadow:
+        0 0 5px #ff1b2d,
+        0 0 15px #ff1b2d,
+        0 0 30px #ff1b2d,
+        0 0 60px #ff0000;
+
+    animation: redGlow 1.5s infinite alternate;
+}
+
+
+/* ==========================================
+   CONGRATULATIONS
+========================================== */
+
+.success-screen p {
+
+    margin: 12px 0;
+
+    font-family: "Courier New", monospace;
+
+    font-size: 20px;
+
+    letter-spacing: 2px;
+
+}
+
+
+.success-screen p:nth-of-type(1) {
+
+    color: white;
+
+    font-size: 28px;
+
+    font-weight: bold;
+
+}
+
+
+/* ==========================================
+   NEXT RIDDLE BUTTON
+========================================== =
+
+.next-riddle {
+
+    margin-top: 30px;
+
+    padding: 14px 32px;
+
+    background: transparent;
+
+    color: #ff1b2d;
+
+    border: 2px solid #ff1b2d;
+
+    border-radius: 8px;
+
+    font-family: "Courier New", monospace;
+
+    font-size: 18px;
+
+    font-weight: bold;
+
+    letter-spacing: 2px;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 0 8px rgba(255, 0, 0, 0.7);
+
+    transition:
+        background 0.3s ease,
+        color 0.3s ease,
+        box-shadow 0.3s ease,
+        transform 0.3s ease;
+
+}
+
+
+.next-riddle:hover {
+
+    background: #ff1b2d;
+
+    color: black;
+
+    transform: scale(1.05);
+
+    box-shadow:
+        0 0 10px #ff1b2d,
+        0 0 25px #ff1b2d,
+        0 0 50px #ff0000;
+
+}*/
+
+
+/* ==========================================
+   CORRECT / WRONG MESSAGE
+========================================== */
+
+#gameMessage {
+
+    min-height: 25px;
+
+    margin-top: 15px;
+
+    text-align: center;
+
+}
+
+
+#gameMessage.correct {
+
+    color: #ff1b2d;
+
+    text-shadow: 0 0 10px red;
+
+}
+
+
+#gameMessage.wrong {
+
+    color: #ff4444;
+
+    text-shadow: 0 0 8px red;
+
+}
+
+
+/* ==========================================
+   WRONG ANSWER SHAKE
+========================================== */
+
+#answerInput.shake {
+
+    animation: shake 0.45s ease;
+
+}
+
+
+@keyframes shake {
+
+    0% {
+        transform: translateX(0);
+    }
+
+    20% {
+        transform: translateX(-10px);
+    }
+
+    40% {
+        transform: translateX(10px);
+    }
+
+    60% {
+        transform: translateX(-8px);
+    }
+
+    80% {
+        transform: translateX(8px);
+    }
+
+    100% {
+        transform: translateX(0);
+    }
+
+}
+
+
+/* ==========================================
+   GLOW ANIMATION
+========================================== */
+
+@keyframes redGlow {
+
+    from {
+
+        text-shadow:
+            0 0 5px #ff1b2d,
+            0 0 15px #ff1b2d;
+
+    }
+
+    to {
+
+        text-shadow:
+            0 0 10px #ff1b2d,
+            0 0 25px #ff1b2d,
+            0 0 50px #ff0000;
+
+    }
+
+}
+
+#nextButton {
+    display: none;
+    margin-top: 20px;
+    padding: 14px 32px;
+
+    background: transparent;
+    color: #ff1b2d;
+
+    border: 2px solid #ff1b2d;
+    border-radius: 8px;
+
+    font-family: "Courier New", monospace;
+    font-size: 18px;
+    font-weight: bold;
+    letter-spacing: 2px;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 0 8px rgba(255, 0, 0, 0.7);
+
+    transition: 0.3s ease;
+}
+
+#nextButton:hover {
+    background: #ff1b2d;
+    color: black;
+
+    box-shadow:
+        0 0 10px #ff1b2d,
+        0 0 25px #ff1b2d,
+        0 0 50px red;
+
+    transform: scale(1.05);
+}
+/* =========================================
+   JASMINE INTRO CONTINUE BUTTON
+========================================= */
+
+#continueIntroButton {
+
+    display: none;
+
+    margin-top: 25px;
+
+    padding: 12px 30px;
+
+    background: transparent;
+
+    color: white;
+
+    border: 1px solid #ff2020;
+
+    font-family: "Courier New", monospace;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    letter-spacing: 2px;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 0 8px rgba(255, 0, 0, 0.5);
+
+    transition: 0.3s ease;
+}
+
+#continueIntroButton:hover {
+
+    background: #ff2020;
+
+    color: black;
+
+    box-shadow:
+        0 0 10px red,
+        0 0 25px red;
+
+    transform: scale(1.05);
+}
+/* =========================================
+   STRANGER THINGS CONTINUE BUTTON
+========================================= */
+
+#continueIntroButton {
+
+    display: none;
+
+    position: relative;
+
+    margin-top: 28px;
+
+    padding: 11px 28px;
+
+    background: rgba(0, 0, 0, 0.75);
+
+    color: #ffffff;
+
+    border: 1px solid rgba(255, 30, 30, 0.85);
+
+    font-family:
+        Georgia,
+        "Times New Roman",
+        serif;
+
+    font-size: 14px;
+
+    font-weight: bold;
+
+    letter-spacing: 4px;
+
+    text-transform: uppercase;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 0 5px rgba(255, 0, 0, 0.5),
+        inset 0 0 8px rgba(255, 0, 0, 0.12);
+
+    text-shadow:
+        0 0 5px rgba(255, 255, 255, 0.7);
+
+    transition:
+        color 0.3s ease,
+        background 0.3s ease,
+        box-shadow 0.3s ease,
+        transform 0.3s ease;
+
+}
+
+
+/* RED GLOW LINE */
+
+#continueIntroButton::before {
+
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+    bottom: -3px;
+
+    width: 100%;
+    height: 1px;
+
+    background: #ff2020;
+
+    box-shadow:
+        0 0 6px red,
+        0 0 15px red;
+
+    opacity: 0.7;
+}
+
+
+/* HOVER */
+
+#continueIntroButton:hover {
+
+    color: #ff2020;
+
+    background:
+        rgba(80, 0, 0, 0.45);
+
+    box-shadow:
+        0 0 8px rgba(255, 0, 0, 0.8),
+        0 0 20px rgba(255, 0, 0, 0.45),
+        inset 0 0 15px rgba(255, 0, 0, 0.15);
+
+    text-shadow:
+        0 0 5px red,
+        0 0 12px red;
+
+    transform:
+        translateY(-2px);
+
+}
+
+
+/* CLICK */
+
+#continueIntroButton:active {
+
+    transform:
+        translateY(1px);
+
+    box-shadow:
+        0 0 15px red,
+        inset 0 0 20px rgba(255, 0, 0, 0.3);
+
+}
+#wrongAnswerScreen {
+    position: fixed;
+    inset: 0;
+
+    width: 100%;
+    height: 100vh;
+
+    background: #000;
+
+    z-index: 100;
+
+    display: none;
+
+    align-items: flex-end;
+    justify-content: center;
+
+    padding-bottom: 70px;
+}
+
+#part2Video {
+    position: absolute;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    z-index: -1;
+}
+
+#wrongContinueButton {
+    position: relative;
+
+    padding: 14px 35px;
+
+    background: rgba(0, 0, 0, 0.85);
+
+    color: #fff;
+
+    border: 1px solid #ff2020;
+
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: 14px;
+    font-weight: bold;
+
+    letter-spacing: 4px;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 0 8px rgba(255, 0, 0, 0.8),
+        0 0 25px rgba(255, 0, 0, 0.35);
+
+    text-shadow: 0 0 8px #fff;
+
+    transition: 0.3s ease;
+}
+
+#wrongContinueButton:hover {
+    color: #ff2020;
+
+    box-shadow:
+        0 0 10px red,
+        0 0 25px red,
+        0 0 45px rgba(255, 0, 0, 0.5);
+
+    text-shadow: 0 0 10px red;
+
+    transform: scale(1.04);
+}
+#wrongAnswerText {
+    position: absolute;
+    top: 80px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    z-index: 5;
+
+    color: #ff2020;
+
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 32px;
+    font-weight: bold;
+    letter-spacing: 7px;
+
+    text-shadow:
+        0 0 8px #ff2020,
+        0 0 20px #ff0000,
+        0 0 40px rgba(255, 0, 0, 0.7);
+}

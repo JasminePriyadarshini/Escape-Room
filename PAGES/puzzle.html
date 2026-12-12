@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>The Upside Down | Puzzle</title>
+
+
+    <!-- GOOGLE FONTS -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Montserrat:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+
+    <!-- PUZZLE CSS -->
+
+    <link rel="stylesheet" href="../CSS/puzzle.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- =====================================================
+         BACKGROUND MUSIC
+    ====================================================== -->
+
+    <audio id="backgroundMusic" loop>
+
+        <source src="../ASSETS/SOUNDS/puzzle.mp3"
+                type="audio/mpeg">
+
+    </audio>
+
+
+
+    <!-- =====================================================
+         GUIDE SCREEN
+    ====================================================== -->
+
+    <div id="guideScreen">
+
+        <div class="guide-container">
+
+
+            <!-- CHARACTER -->
+
+            <div class="character-area">
+
+                <img src="../CHARACTERS/ipsita (1).png"
+                     alt="Ipsita - Guide"
+                     class="guide-character">
+
+            </div>
+
+
+
+            <!-- DIALOGUE -->
+
+            <div class="guide-dialogue">
+
+                <div class="dialogue-box">
+
+                    <h1>HELLO!</h1>
+
+
+                    <p>
+                        I am <strong>Ipsita</strong>,
+                        your guide for this puzzle.
+                    </p>
+
+
+                    <p>
+                        You need to arrange the puzzle pieces
+                        to escape this level.
+                    </p>
+
+
+                    <p class="warning-text">
+
+                        ⚠ Can you put everything back together?
+
+                    </p>
+
+
+                    <button id="continueBtn">
+
+                        CONTINUE →
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- =====================================================
+         LOGO
+    ====================================================== -->
+
+    <img src="../ASSETS/LOGO/UPSIDE DOWN LOGO.png"
+         alt="The Upside Down Logo"
+         class="logo">
+
+
+
+    <!-- =====================================================
+         NAVIGATION LINKS
+    ====================================================== -->
+
+    <div class="nav-links">
+
+        <a href="../PAGES/index (1).html">
+            Home
+        </a>
+
+        <a href="../PAGES/story.html">
+            Story
+        </a>
+
+        <a href="../PAGES/escaperoom.html">
+            Escape Room
+        </a>
+
+        <a href="../PAGES/about.html">
+            About
+        </a>
+
+    </div>
+
+
+
+    <!-- =====================================================
+         MAIN GAME
+    ====================================================== -->
+
+    <main class="container">
+
+
+        <!-- TITLE -->
+
+        <h1 class="title">
+
+            UPSIDE DOWN PUZZLE!
+
+        </h1>
+
+
+        <!-- SUBTITLE -->
+
+        <p class="subtitle">
+
+            Put the pieces together...
+
+            <br>
+
+            Unlock this Level & Move to the Next Puzzle
+
+        </p>
+
+
+
+        <!-- =================================================
+             PUZZLE AREA
+        ================================================== -->
+
+        <div class="game-wrapper">
+
+
+            <!-- PUZZLE BOARD -->
+
+            <div class="puzzle-board"
+                 id="puzzleBoard">
+
+            </div>
+
+
+
+            <!-- PUZZLE PIECES BOX -->
+
+            <div class="pieces-box">
+
+                <h2>
+
+                    PUZZLE PIECES
+
+                </h2>
+
+
+                <div class="pieces-area"
+                     id="piecesArea">
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+
+
+        <!-- =================================================
+             CONTROLS
+        ================================================== -->
+
+        <div class="controls">
+
+
+            <button id="shuffle"
+                    class="game-btn">
+
+                🔀 Shuffle
+
+            </button>
+
+
+            <button id="reset"
+                    class="game-btn">
+
+                🔄 Reset
+
+            </button>
+
+
+            <button id="hint"
+                    class="game-btn">
+
+                💡 Hint
+
+            </button>
+
+
+        </div>
+
+
+
+        <!-- =================================================
+             TIMER
+        ================================================== -->
+
+        <div class="timer">
+
+            TIME LEFT:
+
+            <span id="time">
+
+                01:00
+
+            </span>
+
+        </div>
+
+
+
+        <!-- =================================================
+             RESULT MESSAGE
+        ================================================== -->
+
+        <div id="message"></div>
+
+
+
+        <!-- =================================================
+             NEXT PUZZLE BUTTON
+        ================================================== -->
+
+        <a href="../PAGES/portal.html"
+           id="nextPuzzleBtn">
+
+            NEXT PUZZLE →
+
+        </a>
+
+
+    </main>
+
+
+
+    <!-- =====================================================
+         TIME UP VIDEO SCREEN
+    ====================================================== -->
+
+    <div id="timeUpScreen"
+         class="time-up-screen">
+
+
+        <video id="timeUpVideo"
+               playsinline>
+
+            <source src="../ASSETS/VIDEO/timesup.mp4"
+                    type="video/mp4">
+
+        </video>
+
+
+    </div>
+
+    <!-- =====================================================
+         TIME UP AUDIO 
+    ====================================================== -->
+        
+    <audio id="timeUpAudio">
+        <source
+            src="../ASSETS/SOUNDS/demogorgan.mp3"
+            type="audio/mpeg">
+    </audio>
+
+
+
+     <!-- =================================================
+             TRY AGAIN BUTTON
+        ================================================== -->
+
+        <button id="tryAgainBtn"
+                class="try-again-btn">
+
+            ↻ TRY AGAIN!
+
+        </button>
+
+
+    <!-- =====================================================
+         JAVASCRIPT
+    ====================================================== -->
+
+    <script src="../JS/script.js"></script>
+
+
+</body>
+
+</html>

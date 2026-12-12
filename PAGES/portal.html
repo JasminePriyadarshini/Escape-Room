@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Puzzle 4 - Final Puzzle</title>
+
+    <link rel="stylesheet" href="../CSS/portal.css">
+
+</head>
+
+<body>
+
+    <!-- ================================================= -->
+    <!-- MAIN PUZZLE CONTAINER -->
+    <!-- ================================================= -->
+
+    <div class="portal">
+
+
+        <!-- ================================================= -->
+        <!-- BACKGROUND -->
+        <!-- ================================================= -->
+
+        <img src="../ASSETS/IMAGES/portalbg.jpg"
+             class="background"
+             alt="Upside Down Background">
+
+
+        <!-- ================================================= -->
+        <!-- CLOCK MUSIC -->
+        <!-- ================================================= -->
+
+        <audio id="clockMusic" loop>
+            <source src="../ASSETS/SOUNDS/clock.mp3" type="audio/mpeg">
+        </audio>
+
+
+        <!-- ================================================= -->
+        <!-- RUNNING UP THAT HILL -->
+        <!-- ================================================= -->
+
+        <audio id="escapeMusic">
+            <source src="../ASSETS/SOUNDS/running-up-that-hill.mp3" type="audio/mpeg">
+        </audio>
+
+        <script></script>
+
+
+        <!-- ================================================= -->
+        <!-- 1. INITIAL SCREEN - ENTER -->
+        <!-- ================================================= -->
+
+        <section id="enterScreen" class="screen">
+
+            <button id="enterButton">
+                ENTER
+            </button>
+
+        </section>
+
+
+        <!-- ================================================= -->
+        <!-- 2. SIMRAN GUIDE -->
+        <!-- ================================================= -->
+
+        <section id="guideScreen" class="screen hidden">
+
+            <div class="guide">
+
+                <!-- SIMRAN CHARACTER -->
+
+                <img src="../CHARACTERS/max.png"
+                     class="simran"
+                     alt="Simran">
+
+
+                <!-- SQUARE TEXT BOX -->
+
+                <div class="text-box">
+
+                    <p>
+                        Hello, I am Simran, your guide for the final puzzle.
+                    </p>
+
+                    <p>
+                        You need to solve the riddle to escape the Upside Down.
+                    </p>
+
+                    <p>
+                        Follow the clues carefully and find the correct answer.
+                    </p>
+
+                    <p>
+                        Once you solve it, a portal will appear.
+                    </p>
+
+                    <button id="continueButton">
+                        CONTINUE
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================================================= -->
+        <!-- 3. VECNA RIDDLE -->
+        <!-- ================================================= -->
+
+        <section id="riddleScreen" class="screen hidden">
+
+            <div class="vecna-section">
+
+                <!-- VECNA CHARACTER -->
+
+                <img src="../CHARACTERS/vecna.png"
+                     class="vecna"
+                     alt="Vecna">
+
+
+                <!-- RIDDLE BOX -->
+
+                <div class="puzzle-box">
+
+                    <h1>
+                        THE RIDDLE
+                    </h1>
+
+
+                    <p>
+                        When the clock strikes and the darkness grows,
+There’s one thing that everyone knows.
+Turn me up and let me play,
+I might just keep the monster away.
+                    </p>
+
+                    <p>
+                        In the Upside Down, I can save a soul,
+Through headphones I make you whole.
+I fight the darkness without a fight,
+What am I that brings you back to light?
+                    </p>
+
+                    <p>
+
+                    </p>
+
+                    <p>
+                    </p>
+                    <p>
+                    </p>
+                    <p>
+                    </p>
+
+                    <!-- ANSWER -->
+
+                    <input type="text"
+                           id="answer"
+                           placeholder="Enter your answer...">
+
+
+                    <button id="submitButton">
+                        SUBMIT
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        
+
+        <!-- ================================================= -->
+<!-- 4. CORRECT ANSWER - PORTAL + SONG -->
+<!-- ================================================= -->
+
+<section id="portalScreen" class="screen hidden">
+    <div class="portal-scene">
+
+        <div class="portal-container">
+            <video class="background-video" autoplay muted loop playsinline>
+                <source src="../ASSETS/VIDEO/lastportal.mp4" type="video/mp4">
+            </video>
+
+            <button id="crossPortalButton">CROSS THE PORTAL</button>
+        </div>
+
+        <div class="escape-message">
+            <h1>THE PORTAL IS OPEN</h1>
+            <p>You found the way out.</p>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- ================================================= -->
+<!-- 4. WRONG  ANSWER - -->
+<!-- ================================================= -->
+
+<section id="wrongVideoScreen" class="screen hidden">
+
+    <video id="wrongVideo" playsinline>
+        <source src="../ASSETS/VIDEO/GAMEOVERBG.mp4" type="video/mp4">
+    </video>
+
+    <div class="wrong-message">
+        <button id="tapContinueButton">TAP TO CONTINUE</button>
+    </div>
+
+</section>
+    </div>
+
+
+    <!-- ================================================= -->
+    <!-- JAVASCRIPT FILE -->
+    <!-- ================================================= -->
+
+    <script src="../JS/portal.js"></script>
+
+</body>
+
+</html>

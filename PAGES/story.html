@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>The Story | Upside Down</title>
+    
+    <link rel="stylesheet" href="../CSS/story.css">
+
+   
+</head>
+
+
+<body>
+
+    <span class="sound-icon" id="soundIcon"> 🔈</span>
+ <!-- 
+         BACKGROUND AUDIO
+     -->
+    
+
+<audio id="backgroundMusic" loop>
+    <source src="../ASSETS/SOUNDS/Kids.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+    const music = document.getElementById("backgroundMusic");
+
+    music.volume = 0.5;
+
+    window.addEventListener("load", function () {
+        music.play().catch(() => {
+            // Autoplay blocked
+        });
+    });
+
+    document.addEventListener("click", function () {
+        music.play();
+    }, { once: true });
+</script>
+       
+    <!-- 
+         BACKGROUND IMAGE
+     -->
+
+    <div class="bg-image"></div>
+
+
+    <!-- 
+         DARK OVERLAY
+    -->
+
+    <div class="overlay"></div>
+
+
+    <!-- 
+         RED FLYING PARTICLES
+    -->
+
+    <div class="red-particles">
+
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+
+    </div>
+
+
+    <!--
+         NAVBAR
+    -->
+
+    <header class="navbar">
+
+
+        <!-- LOGO -->
+
+        <div class="logo">
+
+            <img
+                src="../ASSETS/LOGO/UPSIDE DOWN LOGO.png"
+                alt="Upside Down Logo"
+            >
+
+        </div>
+
+
+        <!-- NAVIGATION -->
+
+        <nav>
+
+            <a href="../PAGES/index (1).html">
+                Home
+            </a>
+
+            <a href="../PAGES/story.html">
+                Story
+            </a>
+
+            <a href="../PAGES/escaperoom.html">
+                Escape Room
+            </a>
+            <a href="../PAGES/about.html">
+                About
+            </a>
+
+           
+
+        </nav> 
+
+    </header>
+
+
+    <!-- =====================================
+         MAIN STORY SECTION
+    ====================================== -->
+
+    <main class="story-container">
+
+
+        
+    <!-- TORN PAPER -->
+        <section class="story-paper">
+
+    <!-- TORN PAPER IMAGE -->
+    <img 
+        src="../ASSETS/IMAGES/torn-paper.png" 
+        alt="Old Torn Paper"
+    >
+
+    <!-- TEXT ON PAPER -->
+    <div class="paper-text">
+
+        <h2>HAWKINS</h2>
+
+        <h3>1986</h3>
+
+        <p>
+            Something strange has happened in Hawkins.
+            A gate to another darker world has opened
+            and monsters are beginning to appear.
+        </p>
+
+        <p>
+            Solve the riddles. Each riddle will take you
+            one step closer towards closing the gate.
+        </p>
+
+        <h4>
+            CLOSE THE GATE OR LOSE HAWKINS FOREVER
+        </h4>
+
+    </div>
+
+</section>
+
+  <!-- 
+             RIGHT SIDE STORY
+        -->
+
+        <section class="story-content">
+
+            <h1>
+                THE STORY
+            </h1>
+
+
+            <p>
+                In 1983, the quiet town of Hawkins
+                was shaken by a series of unexplained
+                events.
+            </p>
+
+
+            <p>
+                After a mysterious message was found
+                in an abandoned laboratory, your team
+                is sent to uncover the truth.
+            </p>
+
+
+            <p>
+                But be careful...
+            </p>
+
+
+            <p class="danger-text">
+                The Upside Down is not just a place.
+                It's a threat.
+            </p>
+
+
+            <!-- NEXT BUTTON -->
+
+            <a href="escaperoom.html" class="next-btn">
+                Next →
+            </a>
+
+        </section>
+
+
+    </main>
+
+
+</body>
+
+</html>

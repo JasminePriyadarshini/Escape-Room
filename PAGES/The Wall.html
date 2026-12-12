@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>The Wall | The Upside Down Escape Room</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../CSS/The Wall.css">
+
+</head>
+
+
+<body>
+
+    <!-- 
+         BACKGROUND AUDIO
+     -->
+    
+
+<audio id="backgroundMusic" loop>
+    <source src="../ASSETS/SOUNDS/wallbg.mp3" type="audio/mpeg">
+</audio>
+<script>
+    const music = document.getElementById("backgroundMusic");
+
+    music.volume = 1.0;
+
+    window.addEventListener("load", function () {
+        music.play().catch(() => {
+            // Autoplay blocked
+        });
+    });
+
+    document.addEventListener("click", function () {
+        music.play();
+    }, { once: true });
+</script>
+
+
+    <!--BACKGROUND VIDEO-->
+
+    <video class="background-video"
+           autoplay
+           muted
+           loop
+           playsinline
+            background-position="center";
+    >
+            
+        <source src="../ASSETS/VIDEO/wallbg.mp4"
+            type="video/mp4">
+
+    </video>
+
+
+    <!-- =====================================
+         BACKGROUND
+    ====================================== -->
+
+    <div class="background"></div>
+
+    <div class="dark-overlay"></div>
+
+
+
+    <!-- =====================================
+         NAVBAR
+    ====================================== -->
+
+    <nav class="navbar">
+
+
+        <!-- LOGO -->
+
+        <a href="index (1).html" class="logo-link">
+
+            <img
+                src="../ASSETS/LOGO/UPSIDE DOWN LOGO.png"
+                alt="Upside Down Escape Room"
+                class="logo"
+            >
+
+        </a>
+
+
+
+        <!-- NAVIGATION LINKS -->
+
+        <div class="nav-links">
+
+            <a href="index (1).html">
+                Home
+            </a>
+
+            <a href="story.html">
+                Story
+            </a>
+
+            <a
+                href="escaperoom.html"
+                class="active"
+            >
+                Escape Room
+            </a>
+
+            <a href="#">
+                About
+            </a>
+
+        </div>
+
+
+
+        <!-- START GAME BUTTON 
+
+        <a
+            href="The Wall.html"
+            class="start-game"
+        >
+            Start Game
+        </a>-->
+
+
+    </nav>
+
+
+
+    <!-- =====================================
+         HELP BUTTON
+    ====================================== -->
+
+    <input
+        type="checkbox"
+        id="helpToggle"
+        class="help-toggle"
+    >
+
+
+    <label
+        for="helpToggle"
+        class="help-button"
+    >
+        ?
+    </label>
+
+
+
+    <!-- =====================================
+         HELP BOX
+    ====================================== -->
+
+    <div class="help-box">
+
+
+        <label
+            for="helpToggle"
+            class="close-help"
+        >
+            ×
+        </label>
+
+
+        <h2>
+            HOW TO PLAY
+        </h2>
+
+
+        <p>
+            Look carefully at the wall.
+        </p>
+
+
+        <p>
+            The lights will reveal a hidden message.
+        </p>
+
+
+        <p>
+            Remember the letters in the correct order.
+        </p>
+
+
+        <p>
+            Enter the hidden message in the answer box.
+        </p>
+
+
+        <div class="help-warning">
+
+            ⚠ Watch carefully...
+
+        </div>
+
+
+    </div>
+
+
+
+    <!-- =====================================
+         JASMINE INTRODUCTION
+    ====================================== -->
+
+    <section
+        id="jasmineIntro"
+        class="jasmine-intro"
+    >
+
+
+        <div class="jasmine-container">
+
+
+            <!-- =================================
+                 JASMINE CHARACTER
+            ================================== -->
+
+            <div class="jasmine-frame">
+
+
+                <img
+                    src="../CHARACTERS/jasminee.png"
+                    alt="Jasmine"
+                    class="jasmine"
+                >
+
+
+            </div>
+
+
+
+            <!-- =================================
+                 DIALOGUE BOX
+            ================================== -->
+<div class="dialogue-box">
+
+    <div class="speaker">
+        JASMINE
+    </div>
+
+    <p id="dialogueText"></p>
+
+    <button id="continueIntroButton" type="button">
+        CONTINUE
+    </button>
+
+</div>
+
+
+    </section>
+
+
+
+    <!-- =====================================
+         THE WALL PUZZLE
+    ====================================== -->
+
+    <main
+        id="wallPuzzle"
+        class="wall-puzzle"
+    >
+
+
+        <!-- =================================
+             PUZZLE HEADER
+        ================================== -->
+
+        <div class="game-header">
+
+
+            <p class="puzzle-number">
+
+                PUZZLE 01
+
+            </p>
+
+
+            <h1>
+
+                THE WALL
+
+            </h1>
+
+
+            <p class="subtitle">
+
+                Something is trying to communicate...
+
+            </p>
+
+
+        </div>
+
+
+
+        <!-- =================================
+             ALPHABET WALL
+        ================================== -->
+
+        <div class="alphabet-wall">
+
+
+            <div class="wall-title">
+
+                THE LIGHTS ARE SPEAKING
+
+            </div>
+
+
+
+            <!-- LETTERS -->
+
+            <div class="letters">
+
+
+                <span data-letter="A">A</span>
+
+                <span data-letter="B">B</span>
+
+                <span data-letter="C">C</span>
+
+                <span data-letter="D">D</span>
+
+                <span data-letter="E">E</span>
+
+                <span data-letter="F">F</span>
+
+                <span data-letter="G">G</span>
+
+                <span data-letter="H">H</span>
+
+                <span data-letter="I">I</span>
+
+                <span data-letter="J">J</span>
+
+                <span data-letter="K">K</span>
+
+                <span data-letter="L">L</span>
+
+                <span data-letter="M">M</span>
+
+                <span data-letter="N">N</span>
+
+                <span data-letter="O">O</span>
+
+                <span data-letter="P">P</span>
+
+                <span data-letter="Q">Q</span>
+
+                <span data-letter="R">R</span>
+
+                <span data-letter="S">S</span>
+
+                <span data-letter="T">T</span>
+
+                <span data-letter="U">U</span>
+
+                <span data-letter="V">V</span>
+
+                <span data-letter="W">W</span>
+
+                <span data-letter="X">X</span>
+
+                <span data-letter="Y">Y</span>
+
+                <span data-letter="Z">Z</span>
+
+
+            </div>
+
+
+        </div>
+
+
+
+        <!-- =================================
+             CLUE
+        ================================== -->
+
+        <div class="clue-box">
+
+
+            <p class="clue-label">
+
+                CLUE
+
+            </p>
+
+
+            <p>
+
+                The lights speak one letter at a time.
+
+                <br>
+
+                Watch carefully and remember their order.
+
+            </p>
+
+
+        </div>
+
+
+
+        <!-- =================================
+             ANSWER AREA
+        ================================== -->
+
+        <div class="answer-area">
+
+
+            <input
+                type="text"
+                id="answerInput"
+                placeholder="ENTER THE MESSAGE"
+                autocomplete="off"
+            >
+
+
+            <button
+                id="submitButton"
+                type="button"
+            >
+
+                SUBMIT
+
+            </button>
+
+
+        </div>
+
+
+
+        <!-- =================================
+             GAME MESSAGE
+        ================================== -->
+
+        <p id="gameMessage"></p>
+
+
+
+        <!-- =================================
+             NEXT PUZZLE
+        ================================== -->
+
+        <a
+            href="../PAGES/Radio.html"
+            id="nextButton"
+            class="next-button" type="button">
+            NEXT
+        </a>
+        
+        
+
+        <!--<button
+            id="nextButton"
+            class="next-button"
+            type="button" 
+        >
+
+            NEXT PUZZLE →
+
+        </button>-->
+
+
+    </main>
+
+
+
+    <!-- =====================================
+         BACKGROUND MUSIC
+    ====================================== -->
+
+    <audio
+        id="backgroundMusic"
+        loop
+    >
+
+        <source
+            src="../ASSETS/SOUNDS/background-music.mp3"
+            type="audio/mpeg"
+        >
+
+    </audio>
+
+<div id="wrongAnswerScreen">
+    <div id="wrongAnswerText">WRONG ANSWER</div>
+        <video id="part2Video" autoplay loop playsinline >      
+      <source src="../ASSETS/VIDEO/failedwall.mp4" type="video/mp4">
+    </video>
+
+    <button id="wrongContinueButton" type="button">
+        TAP TO CONTINUE
+    </button>
+</div>
+
+    <!-- =====================================
+         JAVASCRIPT
+    ====================================== -->
+
+    <script src="../JS/The Wall.js"></script>
+
+
+</body>
+
+</html>

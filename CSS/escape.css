@@ -1,0 +1,466 @@
+/* BASIC SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+
+    background-color: black;
+    color: white;
+
+    font-family: Arial, sans-serif;
+
+    overflow: hidden;
+}
+
+
+/* BACKGROUND */
+
+.bg-image {
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background-image: url("../assets/images/BG2.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    z-index: -2;
+}
+
+
+/* DARK OVERLAY */
+
+.overlay {
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background-color: rgba(0, 0, 0, 0.5);
+
+    z-index: -1;
+}
+
+
+/* NAVBAR */
+
+.navbar {
+    width: 100%;
+    height: 90px;
+
+    padding: 15px 50px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+/* LOGO */
+
+.logo img {
+    width: 180px;
+    display: block;
+    .logo {
+    filter: drop-shadow(0 0 5px red)
+            drop-shadow(0 0 15px red)
+            drop-shadow(0 0 30px red);
+}
+    
+   
+    
+}
+
+
+/* NAVIGATION */
+
+.navbar nav {
+    display: flex;
+    align-items: center;
+
+    gap: 30px;
+}
+
+.navbar nav a {
+    color: white;
+
+    text-decoration: none;
+
+    font-size: 15px;
+
+    font-weight: bold;
+}
+
+.navbar nav a:hover {
+    color: red;
+}
+
+
+/* START GAME BUTTON */
+
+.start-btn {
+    padding: 10px 20px;
+
+    border: 1px solid red;
+
+    background-color: rgba(80, 0, 0, 0.4);
+}
+
+
+/* MAIN SECTION */
+
+.victory-container {
+    width: 100%;
+    height: calc(100vh - 90px);
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+}
+
+
+/* CONTENT */
+
+.victory-content {
+    width: 600px;
+}
+
+
+/* SMALL LOGO */
+
+.victory-logo img {
+    width: 370px;
+    margin-bottom: 25px;
+}
+
+
+/* HEADING */
+
+.victory-content h1 {
+    font-size: 55px;
+
+    color: red;
+
+    margin-bottom: 20px;
+
+    text-shadow: 0 0 10px red;
+}
+
+
+/* TEXT */
+
+.victory-content p {
+    font-size: 18px;
+
+    margin-bottom: 8px;
+
+    text-shadow: 0 0 5px black;
+}
+
+
+
+
+/* BUTTONS */
+
+.victory-buttons {
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    gap: 15px;
+}
+
+
+/* PLAY AGAIN BUTTON */
+
+.play-again-btn {
+    width: 220px;
+
+    padding: 12px;
+
+    color: white;
+    text-decoration: none;
+
+    border: 1px solid red;
+    transition: 0.3s ease;
+
+    /*background-color: rgba(100, 0, 0, 0.5);*/
+
+    /* Red glow */
+    box-shadow: 0 0 10px red, 0 0 20px rgba(255, 0, 0, 0.6);
+
+    text-shadow: 0 0 5px red;
+}
+
+.play-again-btn:hover {
+    background-color: red;
+
+    /* Stronger glow on hover */
+    box-shadow: 0 0 15px red, 0 0 30px red;
+    color: white;
+    transform: translateX(5px);
+}
+
+.pop-text {
+    color: #fff;
+    text-shadow:
+        0 0 5px #fff,
+        0 0 15px red,
+        0 0 30px red;
+
+    animation: creepyPop 1s ease-out;
+}
+
+@keyframes creepyPop {
+    0% {
+        transform: scale(0);
+        opacity: 0;
+    }
+
+    60% {
+        transform: scale(1.15);
+        opacity: 1;
+    }
+
+    80% {
+        transform: scale(0.95);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+/* HOME BUTTON */
+
+.home-btn {
+    width: 220px;
+
+    padding: 12px;
+
+    color: white;
+
+    text-decoration: none;
+
+    border: 1px solid white;
+    box-shadow: 0 0 10px white, 0 0 20px rgba(255, 252, 252, 0.6);
+
+    text-shadow: 0 0 5px rgb(255, 255, 255);
+     transition: 0.3s ease;
+
+}
+
+
+.home-btn:hover {
+    background-color: white;
+
+    color: black;
+
+    box-shadow: 0 0 15px whitesmoke, 0 0 30px whitesmoke;
+    color: black;
+    transform: translateX(5px);
+}
+/* Blue floating particles */
+
+.blue-particles {
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    pointer-events: none;
+
+    z-index: 0;
+}
+
+.blue-particles span {
+    position: absolute;
+
+    width: 6px;
+    height: 6px;
+
+    background-color: #4da6ff;
+
+    border-radius: 50%;
+
+    box-shadow: 0 0 8px #4da6ff;
+
+    animation: blueFloat 10s linear infinite;
+
+    opacity: 0;
+}
+
+
+/* Different positions and speeds */
+
+.blue-particles span:nth-child(1) {
+    left: 10%;
+    animation-delay: 1s;
+}
+
+.blue-particles span:nth-child(2) {
+    left: 20%;
+    animation-delay: 4s;
+}
+
+.blue-particles span:nth-child(3) {
+    left: 30%;
+    animation-delay: 7s;
+}
+
+.blue-particles span:nth-child(4) {
+    left: 40%;
+    animation-delay: 2s;
+}
+
+.blue-particles span:nth-child(5) {
+    left: 50%;
+    animation-delay: 6s;
+}
+
+.blue-particles span:nth-child(6) {
+    left: 60%;
+    animation-delay: 3s;
+}
+
+.blue-particles span:nth-child(7) {
+    left: 70%;
+    animation-delay: 8s;
+}
+
+.blue-particles span:nth-child(8) {
+    left: 80%;
+    animation-delay: 5s;
+}
+
+.blue-particles span:nth-child(9) {
+    left: 90%;
+    animation-delay: 9s;
+}
+
+.blue-particles span:nth-child(10) {
+    left: 95%;
+    animation-delay: 3s;
+}
+.blue-particles span:nth-child(11) {
+    left: 6%;
+    animation-delay: 3s;
+}
+
+.blue-particles span:nth-child(12) {
+    left: 70%;
+    animation-delay: 8s;
+}
+
+.blue-particles span:nth-child(13) {
+    left: 80%;
+    animation-delay: 5s;
+}
+
+.blue-particles span:nth-child(14) {
+    left: 90%;
+    animation-delay: 9s;
+}
+
+.blue-particles span:nth-child(15) {
+    left: 95%;
+    animation-delay: 3s;
+}
+
+.sound-icon {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    cursor: pointer;
+    z-index: 1000;
+}
+/* Floating animation */
+
+@keyframes blueFloat {
+
+    0% {
+        bottom: -10px;
+        opacity: 0;
+    }
+
+    20% {
+        opacity: 0.8;
+    }
+
+    50% {
+        opacity: 0.5;
+    }
+
+    80% {
+        opacity: 0.8;
+    }
+
+    100% {
+        bottom: 100%;
+        opacity: 0;
+    }
+
+}
+
+/* MOBILE */
+
+@media (max-width: 900px) {
+
+    body {
+        overflow-y: auto;
+    }
+
+    .navbar {
+        height: auto;
+
+        padding: 15px 20px;
+
+        flex-direction: column;
+
+        gap: 20px;
+    }
+
+    .navbar nav {
+        flex-wrap: wrap;
+
+        justify-content: center;
+
+        gap: 15px;
+    }
+
+    .victory-container {
+        height: auto;
+
+        padding: 40px 20px;
+    }
+
+    .victory-content h1 {
+        font-size: 40px;
+    }
+
+    .victory-image img {
+        width: 280px;
+    }
+}
